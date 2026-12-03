@@ -1,147 +1,91 @@
-# Conditions générales d’utilisation
+# Conditions générales d’utilisation — Apprenti Savoir
 
-Les présentes conditions générales s’appliquent à l’application DADDY'S SCHOOL pour appareils mobiles, appareils Windows et navigateurs Web, ainsi qu’aux services associés exploités par Amadou Diawara (collectivement, l’« Application »). Amadou Diawara est ci-après désigné le « Fournisseur de services ».
+**Dernière mise à jour : 3 décembre 2026**
 
-En téléchargeant ou en utilisant l’Application, vous acceptez les présentes conditions générales. Veuillez les lire attentivement avant d’utiliser l’Application.
+Les présentes conditions régissent l’accès à l’application **Apprenti Savoir** et son utilisation par les parents, représentants légaux et élèves (l’« Application »). Le service est exploité par Amadou Diawara (le « Fournisseur »). En créant un compte ou en utilisant l’Application, vous acceptez ces conditions. Si vous ne les acceptez pas, n’utilisez pas le service.
 
-## Licence d’utilisation de l’Application
+## 1. Objet du service
 
-Sous réserve du respect des présentes conditions, le Fournisseur de services vous accorde une licence limitée, non exclusive, non transférable et révocable vous autorisant à installer et à utiliser l’Application sur un appareil mobile, un appareil Windows ou un ordinateur à des fins personnelles ou pour les besoins internes d’une entreprise. Vous ne pouvez pas reproduire, distribuer, modifier, créer des œuvres dérivées de l’Application, procéder à son ingénierie inverse, la décompiler ou la désassembler, sauf dans la mesure expressément autorisée par la loi applicable.
+Apprenti Savoir est une application éducative proposant des cours, exercices et quiz, notamment en français, mathématiques et anglais, pour des élèves de la maternelle au collège. Elle permet aux parents de créer des profils d’élèves et de suivre certaines activités et progressions. Les contenus et fonctionnalités peuvent évoluer.
 
-## Propriété intellectuelle
+L’Application est un outil pédagogique complémentaire ; elle ne remplace ni l’enseignement scolaire, ni les conseils d’un enseignant, ni la supervision d’un parent. Aucun résultat scolaire particulier n’est garanti.
 
-Le Fournisseur de services conserve l’ensemble des droits de propriété intellectuelle relatifs à l’Application, notamment son code, son design, ses marques, marques de service, noms commerciaux, logos et éléments de marque (la « Propriété intellectuelle »). Aucune disposition des présentes conditions ne vous accorde une licence ou un droit d’utiliser les marques, logos ou éléments de marque du Fournisseur de services. Vous vous engagez à ne pas supprimer, modifier ou masquer les mentions de droit d’auteur, de marque ou toute autre mention de propriété affichée dans ou sur l’Application.
+## 2. Comptes parent et élève
 
-## Résiliation
+Le parent ou représentant légal crée et gère son compte ainsi que les profils des enfants dont il est responsable. Il doit fournir des informations exactes, garder ses moyens de connexion confidentiels, sécuriser son appareil et signaler rapidement tout accès non autorisé à **damadouiawara@gmail.com**.
 
-Le Fournisseur de services peut suspendre votre accès à l’Application ou aux services si vous commettez un manquement grave aux présentes conditions. Il vous adressera une notification écrite du manquement et, si celui-ci peut être corrigé, vous disposerez de 14 jours à compter de la réception de cette notification pour y remédier. Si vous ne remédiez pas au manquement dans ce délai, le Fournisseur de services pourra mettre fin à votre accès.
+Le parent confirme être autorisé à communiquer les données de l’enfant et à accepter les présentes conditions pour son compte lorsque la loi le permet. Il supervise l’utilisation de l’Application par l’enfant et veille à ce que celui-ci n’utilise pas le service sans l’encadrement requis par son âge et la loi applicable. Les élèves ne doivent pas partager leur code secret.
 
-Le Fournisseur de services peut suspendre ou résilier immédiatement votre accès, sans préavis, si vous enfreignez la loi applicable, portez atteinte à des droits de propriété intellectuelle ou adoptez un comportement susceptible de nuire à d’autres utilisateurs ou au Fournisseur de services.
+Vous devez respecter l’âge minimal et les règles de consentement applicables dans votre pays. Lorsque la loi exige le consentement d’un parent ou représentant légal, l’accès d’un mineur est subordonné à ce consentement.
 
-À la résiliation, votre droit d’utiliser l’Application prend fin et vous devez supprimer toutes les copies présentes sur vos appareils.
+## 3. Utilisation autorisée et règles de conduite
 
-En accédant à l’Application et en l’utilisant, vous déclarez être légalement autorisé à le faire dans votre juridiction. Vous devez être âgé d’au moins 16 ans (âge du consentement numérique dans votre juridiction) pour utiliser l’Application. Si vous avez moins de 16 ans, un parent ou un représentant légal doit lire et accepter les présentes conditions en votre nom.
+Vous pouvez utiliser l’Application à des fins personnelles et éducatives, conformément à ces conditions et à la loi. Il est interdit de :
 
-Toute copie ou modification non autorisée de l’Application, de toute partie de celle-ci ou des marques du Fournisseur de services est strictement interdite. Toute tentative d’extraction du code source de l’Application ou de création de versions dérivées est interdite. Tous les droits de marque, droits d’auteur, droits sur les bases de données et autres droits de propriété intellectuelle liés à l’Application demeurent la propriété du Fournisseur de services.
+- utiliser l’Application à des fins illicites, frauduleuses ou portant atteinte aux droits d’autrui ;
+- perturber le service, contourner ses mesures de sécurité, accéder sans autorisation aux comptes ou systèmes, ou tenter d’en extraire le code source, sauf autorisation impérative de la loi ;
+- copier, redistribuer, modifier ou exploiter commercialement les contenus ou éléments de l’Application sans autorisation, sous réserve des exceptions prévues par la loi ;
+- publier ou transmettre des contenus illégaux, menaçants, harcelants, diffamatoires, discriminatoires, haineux, trompeurs, portant atteinte à la vie privée ou aux droits de propriété intellectuelle, ou contenant un logiciel malveillant ;
+- publier les données personnelles d’un enfant ou d’un tiers sans autorisation valable.
 
-## Contenu généré par les utilisateurs et utilisation acceptable
+Si une fonctionnalité permet de poser des questions ou de soumettre du contenu, vous demeurez responsable de ce que vous y saisissez. Ne transmettez pas de données sensibles qui ne sont pas nécessaires au service.
 
-Si l’Application permet aux utilisateurs de publier, partager ou téléverser du contenu, vous vous engagez à ne pas publier de contenu qui :
+## 4. Assistant pédagogique automatisé
 
-- est illégal ou porte atteinte aux droits de propriété intellectuelle de tiers (droit d’auteur, marque, brevet) ;
-- est injurieux, menaçant, harcelant, diffamatoire ou constitue un discours haineux ;
-- comporte de la discrimination ou incite à la violence ou à une activité illégale ;
-- constitue du spam, une tentative d’hameçonnage ou contient un logiciel malveillant ;
-- porte atteinte à la vie privée ou aux droits relatifs aux données personnelles d’autrui ;
-- est trompeur, faux ou mensonger ;
-- contient des images explicites de violence ou à caractère sexuel, sauf si un contrôle d’âge approprié est mis en place.
+Certaines fonctionnalités peuvent utiliser des systèmes automatisés ou un service d’IA pour expliquer une leçon, proposer des fiches ou générer un quiz. Les réponses peuvent être incomplètes ou erronées et doivent être vérifiées par un parent ou un enseignant. Elles ne constituent pas une évaluation officielle ni un avis professionnel. Leur utilisation et le traitement des informations transmis sont décrits dans la Politique de confidentialité.
 
-Le Fournisseur de services se réserve le droit de :
+## 5. Contenus et propriété intellectuelle
 
-- supprimer tout contenu qui enfreint ces règles ou en désactiver l’accès ;
-- suspendre ou résilier les comptes des utilisateurs qui enfreignent ces règles de manière répétée ;
-- coopérer avec les autorités chargées de l’application de la loi si un contenu illégal est signalé ;
-- modérer, filtrer ou masquer tout contenu qui enfreint les présentes conditions, la loi applicable ou les règles ci-dessus.
+Le Fournisseur ou ses concédants détiennent les droits sur l’Application, son logiciel, son design, ses marques et ses contenus pédagogiques, sous réserve des droits de tiers. Les présentes conditions vous accordent un droit personnel, limité, non exclusif, non transférable et révocable d’utiliser l’Application conformément à sa destination. Elles ne transfèrent aucun droit de propriété.
 
-Le contenu soumis par l’intermédiaire de l’Application peut être visible par d’autres utilisateurs ou par le public, selon le fonctionnement de l’Application.
+Vous conservez les droits que vous détenez sur les contenus que vous soumettez. Vous autorisez le Fournisseur, pour la durée nécessaire à l’exploitation du service, à héberger, traiter, reproduire et afficher ces contenus uniquement dans la mesure nécessaire à leur transmission, au fonctionnement des fonctionnalités demandées, à la sécurité et à l’assistance. Cette autorisation prend fin lorsque les contenus sont supprimés, sauf conservation technique ou légale nécessaire.
 
-Si vous estimez qu’un contenu enfreint les présentes conditions, porte atteinte à vos droits ou est illégal, vous pouvez le signaler au Fournisseur de services à damadouiawara@gmail.com. Votre signalement doit fournir suffisamment d’informations pour permettre l’identification du contenu et l’examen de la situation.
+## 6. Abonnements et paiements
 
-Lorsque l’Application propose ces fonctionnalités, vous pouvez également signaler un contenu, bloquer d’autres utilisateurs ou désactiver les notifications directement dans l’interface de l’Application. Le Fournisseur de services examinera les signalements conformément aux présentes conditions et à la loi applicable.
+Certaines fonctionnalités nécessitent des frais d’inscription ou un abonnement payant. Le prix, la durée, le contenu de l’offre, la devise et les modalités applicables sont ceux présentés dans l’Application avant la confirmation du paiement. Les tarifs peuvent être affichés en francs CFA (XOF) lorsque cette devise est proposée.
 
-Le Fournisseur de services peut examiner les contenus signalés, demander des informations supplémentaires si nécessaire, supprimer un contenu ou en restreindre l’accès, et prendre des mesures à l’encontre du compte responsable lorsque cela est approprié.
+Les paiements peuvent être traités par Stripe, Wave ou Orange Money selon l’option disponible. Le prestataire de paiement peut appliquer ses propres conditions et traiter les données nécessaires à la transaction. L’Application conserve des informations de suivi telles que la formule, le montant, le statut et les références de paiement ; les données complètes de carte sont gérées par le prestataire concerné.
 
-En soumettant du contenu généré par les utilisateurs, vous accordez au Fournisseur de services une licence non exclusive, mondiale et libre de redevances lui permettant d’utiliser, de reproduire, de distribuer, de préparer des œuvres dérivées, d’afficher et de représenter ce contenu dans la mesure nécessaire au fonctionnement et à la fourniture de l’Application.
+La facturation, le renouvellement, l’échéance, l’annulation et les éventuelles conditions de remboursement dépendent de l’offre choisie, du moyen de paiement et de la loi applicable. Ces modalités vous sont présentées au moment de l’achat ou par le prestataire concerné. En cas de question sur un paiement, contactez **damadouiawara@gmail.com** avec les informations de transaction, sans transmettre de numéro complet de carte ni de code secret.
 
-Votre contenu peut inclure des données personnelles. Le traitement des données personnelles liées au contenu généré par les utilisateurs est régi par la Politique de confidentialité. Ne publiez pas les données personnelles d’autrui sans son consentement.
+## 7. Disponibilité, mises à jour et mode hors connexion
 
-Le Fournisseur de services s’efforce de rendre l’Application aussi utile et efficace que possible. Il se réserve le droit de modifier l’Application ou de facturer ses services, à tout moment et pour quelque raison que ce soit. Les frais liés à l’Application ou à ses services vous seront clairement communiqués.
+Nous faisons des efforts raisonnables pour maintenir l’Application, mais ne garantissons pas un accès ininterrompu ni l’absence d’erreurs. Certaines fonctionnalités nécessitent Internet, un appareil compatible ou des services tiers. La disponibilité peut être affectée par la maintenance, le réseau ou un événement indépendant de notre volonté.
 
-L’Application stocke et traite les données personnelles que vous avez fournies au Fournisseur de services afin de fournir le service. Il vous appartient de préserver la sécurité de votre appareil et de l’accès à l’Application.
+L’Application peut stocker temporairement certaines données sur votre appareil pour permettre l’usage hors connexion. Les modifications hors connexion peuvent nécessiter une connexion ultérieure pour être synchronisées. Des mises à jour peuvent être nécessaires au maintien du service.
 
-Le Fournisseur de services déconseille fortement le débridage (jailbreak) ou le déverrouillage des privilèges (root) de votre appareil mobile, appareil Windows ou ordinateur, opérations qui suppriment les restrictions logicielles imposées par le système d’exploitation. Elles peuvent exposer votre appareil à des risques de sécurité et empêcher le bon fonctionnement de l’Application.
+Les frais de connexion, de données mobiles ou d’itinérance facturés par votre opérateur restent à votre charge.
 
-### Services tiers
+## 8. Services tiers
 
-- [Google Play Services](https://policies.google.com/terms)
-- [AdMob](https://developers.google.com/admob/terms)
-- [Google Analytics pour Firebase](https://www.google.com/analytics/terms/)
-- [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+L’Application s’appuie notamment sur Supabase, Firebase/Google, Google Gemini pour certaines fonctions d’IA, ainsi que sur les prestataires de paiement disponibles. L’utilisation de leurs services peut être soumise à leurs propres conditions et politiques. Le Fournisseur n’est pas responsable des services qu’il ne contrôle pas, sans limiter les droits que la loi vous accorde.
 
-Certaines fonctionnalités de l’Application nécessitent une connexion Internet active, par Wi-Fi ou par réseau mobile. Le Fournisseur de services ne peut garantir le fonctionnement de l’Application en l’absence de connexion ou en cas d’indisponibilité du réseau.
+## 9. Suspension et résiliation
 
-Si vous utilisez l’Application hors d’une zone Wi-Fi, les conditions de votre opérateur mobile continuent de s’appliquer. Des frais de données ou d’autres frais facturés par votre opérateur peuvent donc vous être imputés. Vous êtes responsable de ces frais, y compris des frais d’itinérance lorsque vous utilisez l’Application à l’étranger.
+Vous pouvez cesser d’utiliser l’Application et demander la suppression de votre compte en contactant **damadouiawara@gmail.com**. Les données peuvent être conservées lorsqu’une obligation légale ou un motif légitime le nécessite, conformément à la Politique de confidentialité.
 
-De même, les conditions de votre fournisseur d’accès à Internet restent applicables et des frais liés à l’utilisation des données peuvent vous être facturés.
+Nous pouvons restreindre ou suspendre l’accès, dans la mesure permise par la loi, si cela est nécessaire pour protéger les utilisateurs ou le service, répondre à une obligation légale, traiter un incident de sécurité ou faire cesser un manquement aux présentes conditions. Lorsque cela est raisonnablement possible, nous vous informerons du motif et des mesures à prendre. La résiliation met fin au droit d’utiliser l’Application, sans supprimer les droits impératifs dont vous bénéficiez.
 
-Le Fournisseur de services ne peut pas toujours être tenu responsable de votre utilisation de l’Application. Il vous appartient notamment de veiller à ce que votre appareil soit chargé. Si votre appareil est déchargé et que vous ne pouvez pas accéder au service, le Fournisseur de services ne pourra en être tenu responsable.
+## 10. Responsabilité
 
-Aucune disposition des présentes conditions ne limite les droits dont vous bénéficiez en vertu des lois applicables en matière de protection des consommateurs et auxquels il ne peut être légalement dérogé.
+L’Application et ses contenus sont fournis dans la mesure permise par la loi. Nous prenons des mesures raisonnables pour assurer le fonctionnement du service, mais ne garantissons pas que les contenus soient toujours exacts, exhaustifs ou adaptés à chaque besoin pédagogique.
 
-## Limitation de responsabilité
+Dans la mesure permise par la loi, le Fournisseur n’est pas responsable des pertes indirectes ou des dommages résultant d’une mauvaise utilisation de l’Application, d’une interruption imputable à un réseau ou service tiers, ou du fait de se fier sans vérification à une réponse automatisée. Cette clause ne limite pas la responsabilité qui ne peut être exclue ou limitée par la loi, notamment en cas de faute intentionnelle, fraude ou dommage corporel lorsque la loi l’interdit.
 
-Dans toute la mesure permise par la loi, le Fournisseur de services ne pourra être tenu responsable des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, notamment des pertes de bénéfices, de données ou d’opportunités, résultant de l’utilisation de l’Application ou s’y rapportant.
+## 11. Données personnelles
 
-Toutefois, la responsabilité du Fournisseur de services demeure entière en cas de :
+Le traitement des données personnelles, y compris les informations concernant les enfants, est décrit dans la [Politique de confidentialité](privacy-policy.html), qui fait partie des informations relatives à l’utilisation de l’Application. Veuillez la lire avant d’utiliser le service.
 
-- décès ou dommages corporels causés par sa négligence ;
-- fraude ou déclaration frauduleuse ;
-- toute autre responsabilité qui ne peut être exclue ou limitée en vertu de la loi applicable.
+## 12. Modifications des conditions
 
-Dans toute la mesure permise par la loi, la responsabilité totale du Fournisseur de services pour toute réclamation ne dépassera pas le montant que vous lui avez payé pour l’Application au cours des 12 mois précédant l’événement à l’origine de la réclamation.
+Nous pouvons mettre à jour ces conditions pour tenir compte de changements du service ou de la loi. La version actualisée sera publiée avec sa date de mise à jour. En cas de modification importante, nous vous en informerons par un moyen approprié lorsque la loi l’exige. Si votre consentement est nécessaire, la modification ne prendra effet qu’après l’avoir obtenu.
 
-Le Fournisseur de services n’assume aucune responsabilité pour les pertes, directes ou indirectes, résultant du fait que vous vous fiez entièrement à des informations de tiers fournies par l’intermédiaire de l’Application, ni pour les problèmes liés à ces services tiers.
+## 13. Droit applicable et règlement des litiges
 
-## Indemnisation
+Les présentes conditions sont soumises au droit applicable dans la juridiction compétente, sous réserve des règles impératives de protection des consommateurs et des autres droits qui ne peuvent être écartés. Tout litige sera traité par les juridictions compétentes déterminées par la loi applicable.
 
-Dans toute la mesure permise par la loi, vous acceptez d’indemniser le Fournisseur de services, ses sociétés affiliées, dirigeants, administrateurs, employés et mandataires, et de les dégager de toute responsabilité concernant les réclamations, responsabilités, dommages, pertes et dépenses (y compris les frais juridiques raisonnables) résultant de votre utilisation de l’Application ou de la violation des présentes conditions.
+## 14. Contact
 
-Cette obligation d’indemnisation ne s’applique pas aux réclamations résultant de la négligence propre du Fournisseur de services, d’un manquement de sa part aux présentes conditions ou d’une violation de la loi applicable. Dans les juridictions où l’indemnisation par un consommateur est limitée, la présente clause s’applique uniquement dans la mesure autorisée par la loi.
+Pour toute question, réclamation ou demande concernant l’Application ou ces conditions, contactez **Amadou Diawara** à **damadouiawara@gmail.com**.
 
-Le Fournisseur de services peut mettre à jour l’Application. L’Application est actuellement disponible conformément aux exigences du système d’exploitation et peut évoluer pour répondre à de nouvelles exigences ou fonctionner avec des systèmes supplémentaires. Il vous appartient d’installer les mises à jour proposées. Le Fournisseur de services ne garantit pas la disponibilité permanente de l’Application ni la compatibilité avec toutes les versions des systèmes d’exploitation.
-
-## Droit applicable et juridiction
-
-Les présentes conditions sont régies par les lois de la juridiction dans laquelle le Fournisseur de services est établi, à l’exclusion des règles relatives aux conflits de lois, sauf dans la mesure où les règles impératives de protection des consommateurs en disposent autrement.
-
-Tout litige découlant des présentes conditions ou s’y rapportant sera porté devant les tribunaux compétents conformément à la loi applicable. La présente clause ne limite aucun droit que vous pourriez avoir de saisir les tribunaux de votre lieu de résidence lorsque la loi applicable vous le permet.
-
-## Conformité au règlement sur les services numériques (DSA)
-
-Si l’Application constitue un service intermédiaire au sens du règlement sur les services numériques (règlement (UE) 2022/2065, « DSA »), les dispositions suivantes s’appliquent en complément des conditions ci-dessus.
-
-**Point de contact :** le Fournisseur de services maintient un point de contact unique pour communiquer directement avec les autorités de l’Union européenne et les destinataires du service. Il est joignable à damadouiawara@gmail.com. Si le Fournisseur de services est établi en dehors de l’Union européenne, un représentant légal dans l’UE a été désigné conformément à l’article 13 du DSA.
-
-**Modération des contenus et motivation des décisions :** lorsque le Fournisseur de services restreint l’accès à un contenu, suspend ou résilie un compte, ou limite autrement la disponibilité des fonctionnalités de l’Application, il communique à l’utilisateur concerné une motivation claire et précise. Celle-ci indique la nature de la restriction, son fondement légal ou contractuel et les voies de recours disponibles, conformément à l’article 17 du DSA.
-
-**Notification et action :** les utilisateurs et les tiers peuvent signaler des contenus présumés illicites en utilisant les coordonnées indiquées dans les présentes conditions. Le Fournisseur de services traite ces signalements rapidement et avec diligence, sans prise de décision automatisée lorsque les circonstances exigent un examen humain. Les signalements sont confirmés par voie électronique et la décision est communiquée sans retard injustifié, conformément à l’article 16 du DSA.
-
-**Règlement extrajudiciaire des litiges :** les litiges concernant les décisions de modération, notamment les décisions de restriction de contenu ou de suspension de compte, peuvent être soumis à un organisme de règlement extrajudiciaire certifié conformément à l’article 21 du DSA. Le Fournisseur de services coopérera de bonne foi avec ces organismes. Le recours à ce mode de règlement ne porte pas atteinte à votre droit de saisir les tribunaux.
-
-**Rapports de transparence :** le Fournisseur de services publie périodiquement des rapports de transparence sur ses activités de modération, notamment le nombre de signalements reçus, les mesures prises et les moyens automatisés utilisés, conformément à l’article 24 du DSA. Ces rapports peuvent être demandés à damadouiawara@gmail.com.
-
-Ces dispositions du DSA s’appliquent dans la mesure où l’Application constitue un service intermédiaire au sens du DSA. Elles ne remplacent ni ne limitent les droits ou obligations découlant de la législation applicable en matière de protection des consommateurs ou des données.
-
-## Divisibilité
-
-Si une disposition des présentes conditions est jugée invalide, illégale ou inapplicable par un tribunal compétent, elle sera modifiée dans la mesure minimale nécessaire pour la rendre valide et applicable. Les autres dispositions resteront pleinement en vigueur.
-
-## Intégralité de l’accord
-
-Les présentes conditions, conjointement avec la Politique de confidentialité, constituent l’intégralité de l’accord entre vous et le Fournisseur de services concernant votre utilisation de l’Application et remplacent tout accord ou toute entente antérieurs à ce sujet.
-
-## Modifications des présentes conditions
-
-Le Fournisseur de services peut mettre à jour périodiquement les présentes conditions. Nous vous invitons donc à consulter régulièrement cette page. Toute modification sera publiée sur cette page.
-
-Les versions précédentes des présentes conditions seront conservées et pourront être obtenues sur demande auprès du Fournisseur de services à damadouiawara@gmail.com.
-
-Les présentes conditions générales entrent en vigueur le 3 décembre 2026.
-
-## Nous contacter
-
-Pour toute question ou suggestion concernant les présentes conditions générales, veuillez contacter le Fournisseur de services à damadouiawara@gmail.com.
-
----
-
-Cette page de conditions générales a été générée par [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).
+Ces conditions sont un modèle opérationnel fondé sur les fonctionnalités identifiées dans Apprenti Savoir et ne constituent pas un avis juridique. Le Fournisseur doit vérifier les règles applicables dans les pays où le service est proposé, notamment celles relatives aux mineurs, aux paiements et aux abonnements.

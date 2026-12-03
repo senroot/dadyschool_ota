@@ -1,124 +1,73 @@
-# Politique de confidentialité
+# Politique de confidentialité — Apprenti Savoir
 
-La présente politique de confidentialité s’applique à l’application DADDY'S SCHOOL pour appareils mobiles, appareils Windows et navigateurs Web, ainsi qu’aux services associés exploités par Amadou Diawara (collectivement, l’« Application »). Amadou Diawara est ci-après désigné le « Fournisseur de services ».
+**Dernière mise à jour : 3 décembre 2026**
 
-En téléchargeant ou en utilisant l’Application, vous acceptez les pratiques décrites dans cette politique de confidentialité. Veuillez la lire attentivement.
+La présente politique explique comment Amadou Diawara (le « responsable du traitement » ou « nous ») traite les données personnelles dans l’application **Apprenti Savoir** (l’« Application »), destinée aux parents et aux élèves de la maternelle au collège. Elle couvre l’application mobile et les services associés, notamment l’authentification, les cours, le suivi pédagogique et les paiements.
 
-## Collecte et utilisation des informations
+## 1. Données traitées
 
-L’Application collecte des informations lorsque vous la téléchargez et l’utilisez. Ces informations peuvent notamment inclure :
+Selon les fonctionnalités utilisées, nous pouvons traiter les catégories de données suivantes :
 
-- l’adresse IP de votre appareil ;
-- les pages de l’Application que vous consultez, ainsi que la date, l’heure et la durée de vos visites ;
-- le temps passé sur l’Application ;
-- le système d’exploitation que vous utilisez.
+- **Compte du parent :** nom, numéro de téléphone, adresse e-mail associée au compte, identifiants de compte et informations de profil. L’adresse de connexion peut être créée à partir du numéro de téléphone.
+- **Profil de l’élève :** nom, date de naissance si elle est renseignée, classe ou niveau scolaire, code secret de connexion et lien avec le compte du parent. L’élève peut être mineur ; le parent ou représentant légal crée et gère son profil.
+- **Activité pédagogique :** cours consultés, progression, leçons terminées, réponses aux quiz, résultats, points, badges et statistiques nécessaires au suivi par le parent.
+- **Profil et contenus fournis :** photo d’avatar si vous en ajoutez une, objectifs familiaux et questions ou contenus saisis dans les fonctionnalités de l’Application.
+- **Paiement et abonnement :** formule choisie, montant, devise, moyen de paiement, état de la transaction, dates et références de paiement. Les paiements peuvent être proposés par Stripe, Wave ou Orange Money selon le parcours disponible. Les données de carte ou de compte de paiement sont traitées par le prestataire concerné ; nous ne cherchons pas à enregistrer le numéro complet de carte ni le code de sécurité.
+- **Notifications :** autorisation de notification, jeton technique de notification (FCM), plateforme de l’appareil et notifications associées au compte.
+- **Données techniques nécessaires au service :** identifiants de compte, dates d’activité, informations nécessaires à la sécurité, à la synchronisation et au diagnostic. L’Application conserve également certaines données localement pour permettre un fonctionnement hors connexion.
 
-## Cookies et technologies de suivi
+Ne communiquez pas dans les questions, messages ou autres champs libres des informations sensibles qui ne sont pas nécessaires à l’apprentissage.
 
-L’Application ou les SDK de ses fournisseurs tiers peuvent utiliser des cookies, SDK, pixels et technologies similaires afin d’assurer certaines fonctionnalités, d’effectuer des analyses ou de fournir les services. Lorsque la loi applicable l’exige, le Fournisseur de services vous demandera votre consentement avant d’utiliser ces technologies. Vous pouvez également gérer les cookies dans les paramètres de votre navigateur ou de votre appareil, sachant que certaines fonctionnalités pourraient alors ne plus fonctionner correctement.
+## 2. Finalités et bases du traitement
 
-## Informations de localisation
+Nous utilisons ces données pour créer et gérer les comptes parent et élève, fournir les cours et exercices, sauvegarder et synchroniser la progression, permettre le suivi parental, gérer les abonnements et paiements, envoyer les notifications demandées, répondre aux demandes d’assistance, protéger l’Application contre les abus et respecter nos obligations légales. Selon le contexte et la loi applicable, ces traitements reposent sur l’exécution du service demandé, le consentement, le respect d’obligations légales ou nos intérêts légitimes à sécuriser et améliorer le service.
 
-L’Application collecte la localisation de votre appareil afin de proposer des fonctionnalités fondées sur la localisation, d’améliorer l’Application et de soutenir les services associés.
+## 3. Assistant pédagogique utilisant l’IA
 
-- **Services de géolocalisation :** le Fournisseur de services peut utiliser les données de localisation pour fournir des fonctionnalités ou du contenu adaptés à votre emplacement.
-- **Analyses et améliorations :** des données de localisation agrégées peuvent aider le Fournisseur de services à comprendre les habitudes d’utilisation et à améliorer les performances.
-- **Services tiers :** les données de localisation peuvent être communiquées aux services tiers nécessaires au fonctionnement de l’Application, conformément à la présente politique et à la loi applicable.
+Lorsque vous utilisez l’assistant pédagogique ou une génération personnalisée de quiz, la demande peut être transmise à nos services serveur et à un service d’IA de Google (Gemini) afin de produire une explication, des fiches ou des questions. La demande peut inclure le prénom de l’élève, son niveau scolaire, le titre ou le contenu pédagogique concerné, la question saisie et, si nécessaire, le contexte de la conversation ou les leçons étudiées. Évitez d’inclure des informations personnelles sensibles dans ces demandes. Le traitement par le fournisseur d’IA est également soumis à ses conditions et à ses politiques applicables.
 
-## Vos droits
+## 4. Prestataires et destinataires
 
-Vous pouvez demander l’accès à vos données personnelles détenues par le Fournisseur de services, leur rectification ou leur suppression. Pour exercer ces droits ou retirer votre consentement lorsque le traitement repose sur celui-ci, contactez le Fournisseur de services à l’adresse damadouiawara@gmail.com. Votre demande sera traitée conformément à la loi applicable.
+Les données sont accessibles uniquement aux personnes autorisées et aux prestataires nécessaires au fonctionnement de l’Application, dans la mesure de leurs missions :
 
-## Vos droits à la vie privée en Californie (CCPA/CPRA)
+- **Supabase** pour l’authentification, la base de données, le stockage et les fonctions serveur ;
+- **Firebase / Firebase Cloud Messaging** pour les notifications push ;
+- **Google (Gemini)** pour les fonctionnalités pédagogiques d’IA lorsqu’elles sont utilisées ;
+- **Stripe, Wave et Orange Money** selon le moyen de paiement choisi ;
+- les fournisseurs d’hébergement, de sécurité ou d’assistance technique strictement nécessaires.
 
-Si vous résidez en Californie, vous pouvez notamment avoir le droit de savoir quelles informations personnelles sont collectées, de demander leur suppression et de vous opposer à la vente ou au partage de ces informations, sous réserve des exceptions prévues par la loi. Pour exercer ces droits, contactez le Fournisseur de services à damadouiawara@gmail.com. Le Fournisseur de services ne vous fera pas subir de discrimination pour l’exercice de vos droits.
+Nous pouvons également communiquer des données si la loi l’exige, pour répondre à une demande légale valide ou pour protéger les droits, la sécurité et l’intégrité des utilisateurs et du service. Nous ne vendons pas les données personnelles à des tiers à des fins publicitaires.
 
-Le Fournisseur de services peut utiliser les informations que vous lui communiquez pour vous envoyer des informations importantes et des avis nécessaires ainsi que, lorsque la loi l’autorise, des communications commerciales.
+## 5. Données des enfants et rôle du parent
 
-Pour améliorer votre expérience d’utilisation, le Fournisseur de services peut vous demander certaines informations permettant de vous identifier, notamment votre numéro de téléphone, votre adresse e-mail, vos nom et prénom, votre adresse ou d’autres informations pertinentes. Les informations demandées seront utilisées conformément à la présente politique.
+Apprenti Savoir permet au parent ou représentant légal de créer et gérer les profils d’élèves mineurs. Le parent déclare être habilité à le faire, fournit les informations nécessaires et supervise l’utilisation de l’Application par l’enfant. Les demandes d’accès, de rectification ou de suppression concernant le profil d’un enfant doivent être adressées par son parent ou représentant légal, sous réserve de la loi applicable.
 
-## Accès de tiers aux données
+## 6. Conservation et stockage local
 
-Seules des données agrégées et anonymisées sont périodiquement transmises à des services externes afin d’aider le Fournisseur de services à améliorer l’Application et ses services. Le Fournisseur de services peut partager vos informations avec des prestataires tiers qui fournissent des services en son nom, dans la mesure nécessaire à ces services et conformément aux garanties applicables.
+Nous conservons les données aussi longtemps que nécessaire pour fournir l’Application, gérer le compte et l’abonnement, assurer la sécurité et satisfaire aux obligations légales ou comptables. Certaines données de transaction peuvent être conservées pendant la durée imposée par la loi. Les sauvegardes peuvent subsister temporairement dans les cycles techniques habituels avant leur suppression. Nous n’annonçons pas de durée fixe lorsque celle-ci dépend du type de données, du prestataire ou d’une obligation légale.
 
-## Transferts internationaux de données
+Pour le fonctionnement hors connexion, certaines informations de compte, de cours ou de progression peuvent être mises en cache sur l’appareil. La déconnexion efface les données de session de l’application, mais il peut être nécessaire d’effacer les données de l’application ou de la désinstaller pour supprimer d’autres éléments mis en cache localement.
 
-Le Fournisseur de services ou ses prestataires tiers peuvent transférer des données personnelles vers des pays autres que votre pays de résidence, y compris vers des pays situés en dehors de l’Espace économique européen (EEE). Lorsque la loi applicable l’exige, ces transferts sont encadrés par des garanties appropriées, telles que :
+## 7. Transferts internationaux
 
-- les clauses contractuelles types approuvées par la Commission européenne ;
-- les décisions d’adéquation ou d’autres mécanismes de transfert reconnus par la loi ;
-- votre consentement, lorsque celui-ci est requis et légalement autorisé.
+Nos prestataires peuvent traiter ou héberger des données dans des pays autres que votre pays de résidence. Lorsque la loi applicable l’exige, nous nous appuyons sur un mécanisme de transfert et des garanties appropriés. Les modalités peuvent dépendre du prestataire et de votre lieu de résidence.
 
-Les lois sur la protection des données peuvent différer d’un pays à l’autre. Lorsque la loi l’exige, le Fournisseur de services mettra en place les garanties nécessaires et recueillera tout consentement requis.
+## 8. Sécurité
 
-L’Application utilise des services tiers qui disposent de leur propre politique de confidentialité concernant le traitement des données :
+Nous mettons en œuvre des mesures techniques et organisationnelles destinées à protéger les données. Aucun service en ligne ou stockage local ne peut toutefois être garanti comme totalement sûr. Protégez votre appareil et ne partagez pas le code secret de l’élève. Si vous pensez qu’un compte est compromis, contactez-nous rapidement.
 
-- [Google Play Services](https://www.google.com/policies/privacy/)
-- [AdMob](https://policies.google.com/technologies/partner-sites)
-- [Google Analytics pour Firebase](https://firebase.google.com/support/privacy)
-- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+## 9. Vos choix et vos droits
 
-Le Fournisseur de services peut divulguer les informations que vous fournissez et les informations collectées automatiquement :
+Vous pouvez gérer les autorisations de notifications dans les réglages de votre appareil. Vous pouvez également demander, dans les limites prévues par la loi applicable, l’accès à vos données, leur rectification, leur suppression, la limitation de leur traitement, leur portabilité ou vous opposer à certains traitements, ainsi que retirer un consentement lorsque le traitement en dépend. La suppression d’un compte peut être demandée à **damadouiawara@gmail.com**. Nous pouvons demander des informations raisonnables pour vérifier l’identité et l’autorité du demandeur. Certaines données peuvent devoir être conservées pour respecter la loi ou établir, exercer ou défendre des droits en justice.
 
-- si la loi l’exige, par exemple pour répondre à une assignation ou à une procédure judiciaire similaire ;
-- s’il estime de bonne foi que cette divulgation est nécessaire pour protéger ses droits, votre sécurité ou celle d’autrui, enquêter sur une fraude ou répondre à une demande d’une autorité publique ;
-- à des prestataires de confiance qui agissent pour son compte, n’utilisent pas ces informations à leurs propres fins et ont accepté de respecter les règles applicables en matière de protection des données.
+La désinstallation de l’Application arrête son utilisation sur l’appareil, mais ne constitue pas à elle seule une demande de suppression des données déjà enregistrées sur nos serveurs.
 
-## Opposition à la collecte
+## 10. Modifications
 
-Vous pouvez empêcher toute collecte ultérieure d’informations depuis votre appareil mobile, appareil Windows ou ordinateur en désinstallant l’Application. La désinstallation mettra fin à la collecte par l’Application depuis cet appareil, mais ne supprimera pas nécessairement les données déjà recueillies.
+Nous pouvons modifier cette politique pour refléter l’évolution de l’Application ou de la loi. La version en vigueur sera publiée avec sa date de mise à jour. Lorsque la loi l’exige, nous demanderons le consentement nécessaire avant d’appliquer un changement.
 
-Vous pouvez empêcher la collecte ultérieure d’informations depuis votre appareil en cessant d’utiliser le site Web. Cela mettra fin à la collecte liée à votre utilisation du site, mais ne supprimera pas automatiquement les données déjà recueillies.
+## 11. Contact
 
-Pour demander la suppression de vos données personnelles, retirer votre consentement ou exercer l’un de vos droits, contactez le Fournisseur de services à damadouiawara@gmail.com.
+Pour toute question, demande relative à vos données ou demande concernant le profil d’un enfant, contactez **Amadou Diawara** à **damadouiawara@gmail.com**.
 
-## Durée de conservation des données
-
-Le Fournisseur de services conserve les données personnelles aussi longtemps que nécessaire aux fins indiquées :
-
-- **Données que vous fournissez :** pendant la durée d’utilisation de l’Application, puis 12 mois supplémentaires, sauf si une durée plus longue est exigée par la loi ;
-- **Données collectées automatiquement :** jusqu’à 24 mois à compter de leur collecte, sauf si une conservation plus longue est nécessaire pour respecter la loi ;
-- **Données agrégées et anonymisées :** sans limite de durée, puisqu’elles ne permettent plus de vous identifier ;
-- **Données nécessaires au respect de la loi :** pendant la durée imposée par la loi applicable.
-
-Vous pouvez demander la suppression de vos données personnelles, sous réserve de toute obligation légale de conservation. Pour demander la suppression des données que vous avez fournies par l’intermédiaire de l’Application, contactez le Fournisseur de services à damadouiawara@gmail.com. Certaines de ces données peuvent être nécessaires au bon fonctionnement de l’Application.
-
-## Suppression des données
-
-Vous pouvez demander la suppression de vos données personnelles ou de votre compte en contactant le Fournisseur de services à damadouiawara@gmail.com. Votre demande sera traitée dans les délais prévus par la loi applicable.
-
-Après vérification de votre identité, le Fournisseur de services supprimera vos données personnelles de ses systèmes, sauf si leur conservation est nécessaire pour respecter la loi ou des intérêts commerciaux légitimes.
-
-## Enfants
-
-L’Application n’est pas destinée aux enfants de moins de 16 ans, ni aux enfants n’ayant pas atteint un âge supérieur fixé par la loi applicable. Le Fournisseur de services ne sollicite pas sciemment les données d’enfants et ne leur destine pas l’Application.
-
-Lorsque la loi applicable exige le consentement d’un parent ou d’un tuteur, l’Application ne doit pas être utilisée sans ce consentement. Le Fournisseur de services ne collecte pas sciemment, en violation de la loi, des informations permettant d’identifier personnellement des enfants de moins de 16 ans. S’il découvre qu’un enfant lui a communiqué des informations personnelles, il les supprimera immédiatement de ses serveurs. Si vous êtes parent ou tuteur et pensez que votre enfant a communiqué des informations personnelles au Fournisseur de services, veuillez le contacter à damadouiawara@gmail.com afin que les mesures nécessaires soient prises.
-
-## Sécurité
-
-Le Fournisseur de services veille à préserver la confidentialité de vos informations. Il met en œuvre des mesures de protection physiques, électroniques et organisationnelles pour protéger les informations qu’il traite et conserve.
-
-## Notification des violations de données
-
-En cas de violation de données affectant vos données personnelles, le Fournisseur de services vous en informera conformément aux exigences légales applicables, notamment, lorsque cela est requis, en vous communiquant la nature de la violation et les mesures prises pour y remédier.
-
-## Modifications de la présente politique
-
-Le Fournisseur de services peut mettre à jour cette politique de confidentialité. Il vous informera des modifications importantes en publiant une version mise à jour accompagnée de sa date d’entrée en vigueur. Lorsque la loi l’exige, il sollicitera votre consentement avant l’entrée en vigueur de ces modifications.
-
-Les versions précédentes de cette politique seront conservées et pourront être obtenues sur demande auprès du Fournisseur de services à damadouiawara@gmail.com.
-
-La présente politique de confidentialité entre en vigueur le 3 décembre 2026.
-
-## Votre consentement
-
-Lorsque le traitement repose sur votre consentement, vous le donnez en activant volontairement la fonctionnalité concernée ou en effectuant l’action correspondante. Vous pouvez retirer votre consentement à tout moment, sans que cela affecte les traitements effectués avant ce retrait. Les traitements reposant sur d’autres bases légales sont réalisés comme indiqué ci-dessus.
-
-## Nous contacter
-
-Pour toute question concernant la confidentialité lors de l’utilisation de l’Application ou les pratiques décrites dans cette politique, veuillez contacter le Fournisseur de services par e-mail à damadouiawara@gmail.com.
-
----
-
-Cette page de politique de confidentialité a été générée par [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).
+Cette politique décrit les pratiques identifiées dans l’application Apprenti Savoir ; elle ne remplace pas un avis juridique. Le responsable doit la vérifier et la compléter selon les pays où l’Application est proposée et les pratiques réelles de ses prestataires.
