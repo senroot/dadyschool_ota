@@ -1,18 +1,18 @@
-# Conditions générales d’utilisation — Apprenti Savoir
+# Conditions générales d’utilisation — Daddy's School
 
 **Dernière mise à jour : 3 décembre 2026**
 
-Les présentes conditions régissent l’accès à l’application **Apprenti Savoir** et son utilisation par les parents, représentants légaux et élèves (l’« Application »). Le service est exploité par Amadou Diawara (le « Fournisseur »). En créant un compte ou en utilisant l’Application, vous acceptez ces conditions. Si vous ne les acceptez pas, n’utilisez pas le service.
+Les présentes conditions régissent l’accès à l’application **Daddy's School** et son utilisation par les parents, représentants légaux et élèves (l’« Application »). Le service est exploité par Amadou Diawara (le « Fournisseur »). En créant un compte ou en utilisant l’Application, vous acceptez ces conditions. Si vous ne les acceptez pas, n’utilisez pas le service.
 
 ## 1. Objet du service
 
-Apprenti Savoir est une application éducative proposant des cours, exercices et quiz, notamment en français, mathématiques et anglais, pour des élèves de la maternelle au collège. Elle permet aux parents de créer des profils d’élèves et de suivre certaines activités et progressions. Les contenus et fonctionnalités peuvent évoluer.
+Daddy's School est une application éducative proposant des cours, exercices et quiz, notamment en français, mathématiques et anglais, pour des élèves de la maternelle au collège. Elle permet aux parents de créer des profils d’élèves et de suivre certaines activités et progressions. Les contenus et fonctionnalités peuvent évoluer.
 
 L’Application est un outil pédagogique complémentaire ; elle ne remplace ni l’enseignement scolaire, ni les conseils d’un enseignant, ni la supervision d’un parent. Aucun résultat scolaire particulier n’est garanti.
 
 ## 2. Comptes parent et élève
 
-Le parent ou représentant légal crée et gère son compte ainsi que les profils des enfants dont il est responsable. Il doit fournir des informations exactes, garder ses moyens de connexion confidentiels, sécuriser son appareil et signaler rapidement tout accès non autorisé à **damadouiawara@gmail.com**.
+Le parent ou représentant légal crée et gère son compte ainsi que les profils des enfants dont il est responsable. Il doit fournir des informations exactes, garder ses moyens de connexion confidentiels, sécuriser son appareil et signaler rapidement tout accès non autorisé à **damadoudiawara@gmail.com**.
 
 Le parent confirme être autorisé à communiquer les données de l’enfant et à accepter les présentes conditions pour son compte lorsque la loi le permet. Il supervise l’utilisation de l’Application par l’enfant et veille à ce que celui-ci n’utilise pas le service sans l’encadrement requis par son âge et la loi applicable. Les élèves ne doivent pas partager leur code secret.
 
@@ -46,7 +46,7 @@ Certaines fonctionnalités nécessitent des frais d’inscription ou un abonneme
 
 Les paiements peuvent être traités par Stripe, Wave ou Orange Money selon l’option disponible. Le prestataire de paiement peut appliquer ses propres conditions et traiter les données nécessaires à la transaction. L’Application conserve des informations de suivi telles que la formule, le montant, le statut et les références de paiement ; les données complètes de carte sont gérées par le prestataire concerné.
 
-La facturation, le renouvellement, l’échéance, l’annulation et les éventuelles conditions de remboursement dépendent de l’offre choisie, du moyen de paiement et de la loi applicable. Ces modalités vous sont présentées au moment de l’achat ou par le prestataire concerné. En cas de question sur un paiement, contactez **damadouiawara@gmail.com** avec les informations de transaction, sans transmettre de numéro complet de carte ni de code secret.
+La facturation, le renouvellement, l’échéance, l’annulation et les éventuelles conditions de remboursement dépendent de l’offre choisie, du moyen de paiement et de la loi applicable. Ces modalités vous sont présentées au moment de l’achat ou par le prestataire concerné. En cas de question sur un paiement, contactez **damadoudiawara@gmail.com** avec les informations de transaction, sans transmettre de numéro complet de carte ni de code secret.
 
 ## 7. Disponibilité, mises à jour et mode hors connexion
 
@@ -62,7 +62,7 @@ L’Application s’appuie notamment sur Supabase, Firebase/Google, Google Gemin
 
 ## 9. Suspension et résiliation
 
-Vous pouvez cesser d’utiliser l’Application et demander la suppression de votre compte en contactant **damadouiawara@gmail.com**. Les données peuvent être conservées lorsqu’une obligation légale ou un motif légitime le nécessite, conformément à la Politique de confidentialité.
+Vous pouvez cesser d’utiliser l’Application et demander la suppression de votre compte en contactant **damadoudiawara@gmail.com**. Les données peuvent être conservées lorsqu’une obligation légale ou un motif légitime le nécessite, conformément à la Politique de confidentialité.
 
 Nous pouvons restreindre ou suspendre l’accès, dans la mesure permise par la loi, si cela est nécessaire pour protéger les utilisateurs ou le service, répondre à une obligation légale, traiter un incident de sécurité ou faire cesser un manquement aux présentes conditions. Lorsque cela est raisonnablement possible, nous vous informerons du motif et des mesures à prendre. La résiliation met fin au droit d’utiliser l’Application, sans supprimer les droits impératifs dont vous bénéficiez.
 
@@ -86,6 +86,4 @@ Les présentes conditions sont soumises au droit applicable dans la juridiction 
 
 ## 14. Contact
 
-Pour toute question, réclamation ou demande concernant l’Application ou ces conditions, contactez **Amadou Diawara** à **damadouiawara@gmail.com**.
-
-Ces conditions sont un modèle opérationnel fondé sur les fonctionnalités identifiées dans Apprenti Savoir et ne constituent pas un avis juridique. Le Fournisseur doit vérifier les règles applicables dans les pays où le service est proposé, notamment celles relatives aux mineurs, aux paiements et aux abonnements.
+Pour toute question, réclamation ou demande concernant l’Application ou ces conditions, contactez **Amadou Diawara** à **damadoudiawara@gmail.com** ou au **77 334 58 58**.
