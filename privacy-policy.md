@@ -1,8 +1,8 @@
-# Politique de confidentialité — Apprenti Savoir
+# Politique de confidentialité — Daddy's School
 
 **Dernière mise à jour : 3 décembre 2026**
 
-La présente politique explique comment Amadou Diawara (le « responsable du traitement » ou « nous ») traite les données personnelles dans l’application **Apprenti Savoir** (l’« Application »), destinée aux parents et aux élèves de la maternelle au collège. Elle couvre l’application mobile et les services associés, notamment l’authentification, les cours, le suivi pédagogique et les paiements.
+La présente politique explique comment Amadou Diawara (le « responsable du traitement » ou « nous ») traite les données personnelles dans l’application **Daddy's School** (l’« Application »), destinée aux parents et aux élèves de la maternelle au collège. Elle couvre l’application mobile et les services associés, notamment l’authentification, les cours, le suivi pédagogique et les paiements.
 
 ## 1. Données traitées
 
@@ -40,7 +40,7 @@ Nous pouvons également communiquer des données si la loi l’exige, pour répo
 
 ## 5. Données des enfants et rôle du parent
 
-Apprenti Savoir permet au parent ou représentant légal de créer et gérer les profils d’élèves mineurs. Le parent déclare être habilité à le faire, fournit les informations nécessaires et supervise l’utilisation de l’Application par l’enfant. Les demandes d’accès, de rectification ou de suppression concernant le profil d’un enfant doivent être adressées par son parent ou représentant légal, sous réserve de la loi applicable.
+Daddy's School permet au parent ou représentant légal de créer et gérer les profils d’élèves mineurs. Le parent déclare être habilité à le faire, fournit les informations nécessaires et supervise l’utilisation de l’Application par l’enfant. Les demandes d’accès, de rectification ou de suppression concernant le profil d’un enfant doivent être adressées par son parent ou représentant légal, sous réserve de la loi applicable.
 
 ## 6. Conservation et stockage local
 
@@ -58,7 +58,7 @@ Nous mettons en œuvre des mesures techniques et organisationnelles destinées �
 
 ## 9. Vos choix et vos droits
 
-Vous pouvez gérer les autorisations de notifications dans les réglages de votre appareil. Vous pouvez également demander, dans les limites prévues par la loi applicable, l’accès à vos données, leur rectification, leur suppression, la limitation de leur traitement, leur portabilité ou vous opposer à certains traitements, ainsi que retirer un consentement lorsque le traitement en dépend. La suppression d’un compte peut être demandée à **damadouiawara@gmail.com**. Nous pouvons demander des informations raisonnables pour vérifier l’identité et l’autorité du demandeur. Certaines données peuvent devoir être conservées pour respecter la loi ou établir, exercer ou défendre des droits en justice.
+Vous pouvez gérer les autorisations de notifications dans les réglages de votre appareil. Vous pouvez également demander, dans les limites prévues par la loi applicable, l’accès à vos données, leur rectification, leur suppression, la limitation de leur traitement, leur portabilité ou vous opposer à certains traitements, ainsi que retirer un consentement lorsque le traitement en dépend. La suppression d’un compte peut être demandée à **damadoudiawara@gmail.com**. Nous pouvons demander des informations raisonnables pour vérifier l’identité et l’autorité du demandeur. Certaines données peuvent devoir être conservées pour respecter la loi ou établir, exercer ou défendre des droits en justice.
 
 La désinstallation de l’Application arrête son utilisation sur l’appareil, mais ne constitue pas à elle seule une demande de suppression des données déjà enregistrées sur nos serveurs.
 
@@ -68,6 +68,4 @@ Nous pouvons modifier cette politique pour refléter l’évolution de l’Appli
 
 ## 11. Contact
 
-Pour toute question, demande relative à vos données ou demande concernant le profil d’un enfant, contactez **Amadou Diawara** à **damadouiawara@gmail.com**.
-
-Cette politique décrit les pratiques identifiées dans l’application Apprenti Savoir ; elle ne remplace pas un avis juridique. Le responsable doit la vérifier et la compléter selon les pays où l’Application est proposée et les pratiques réelles de ses prestataires.
+Pour toute question, demande relative à vos données ou demande concernant le profil d’un enfant, contactez **Amadou Diawara** à **damadoudiawara@gmail.com** ou au **77 334 58 58**.
