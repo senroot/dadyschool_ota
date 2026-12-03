@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.0/apprenti_savoir-0.1.0.apk",
+  "sha256": "e0bf1e289eb6b56215842a681009da20f622aa0d12e00336b5ec6a96211197fe",
+  "mandatory": false,
+  "title": "Nouvelle version disponible",
+  "body": "Version initiale : nouveau logo, splash animé, thème aux couleurs du logo, aide et support, mises à jour intégrées."
+}
