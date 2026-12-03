@@ -1,149 +1,147 @@
-**Terms & Conditions**  
+# Conditions générales d’utilisation
 
-These terms and conditions apply to the DADDY'S SCHOOL app for mobile devices, Windows devices, and web browsers, together with any related services operated by Amadou Diawara (collectively, the "Application"). Amadou Diawara is hereby referred to as the "Service Provider".
+Les présentes conditions générales s’appliquent à l’application DADDY'S SCHOOL pour appareils mobiles, appareils Windows et navigateurs Web, ainsi qu’aux services associés exploités par Amadou Diawara (collectivement, l’« Application »). Amadou Diawara est ci-après désigné le « Fournisseur de services ».
 
-By downloading or using the Application, you agree to these Terms and Conditions. You should read them carefully before using the Application.
+En téléchargeant ou en utilisant l’Application, vous acceptez les présentes conditions générales. Veuillez les lire attentivement avant d’utiliser l’Application.
 
-**License to use the Application**
+## Licence d’utilisation de l’Application
 
-Subject to your compliance with these Terms, the Service Provider grants you a limited, non-exclusive, non-transferable, revocable license to install and use the Application on a mobile device, Windows device, or computer for personal or internal business purposes. You may not reproduce, distribute, modify, create derivative works from, reverse engineer, decompile, or disassemble the Application, except as and only to the extent that such activity is expressly permitted by applicable law.
+Sous réserve du respect des présentes conditions, le Fournisseur de services vous accorde une licence limitée, non exclusive, non transférable et révocable vous autorisant à installer et à utiliser l’Application sur un appareil mobile, un appareil Windows ou un ordinateur à des fins personnelles ou pour les besoins internes d’une entreprise. Vous ne pouvez pas reproduire, distribuer, modifier, créer des œuvres dérivées de l’Application, procéder à son ingénierie inverse, la décompiler ou la désassembler, sauf dans la mesure expressément autorisée par la loi applicable.
 
-**Intellectual Property**
+## Propriété intellectuelle
 
-The Service Provider retains all intellectual property rights in the Application, including its code, design, trademarks, service marks, trade names, logos, and branding (the "IP"). Nothing in these Terms grants you any license or right to use the Service Provider's trademarks, logos, or branding for any purpose. You agree not to remove, alter, or obscure any copyright, trademark, or other proprietary notices displayed in or on the Application.
+Le Fournisseur de services conserve l’ensemble des droits de propriété intellectuelle relatifs à l’Application, notamment son code, son design, ses marques, marques de service, noms commerciaux, logos et éléments de marque (la « Propriété intellectuelle »). Aucune disposition des présentes conditions ne vous accorde une licence ou un droit d’utiliser les marques, logos ou éléments de marque du Fournisseur de services. Vous vous engagez à ne pas supprimer, modifier ou masquer les mentions de droit d’auteur, de marque ou toute autre mention de propriété affichée dans ou sur l’Application.
 
-**Termination**
+## Résiliation
 
-The Service Provider may suspend your access to the Application or services if you materially breach these Terms. The Service Provider will provide you with written notice of the breach and, where the breach is capable of cure, you will have 14 days from receipt of notice to remedy the breach. If you fail to cure the breach within that period, the Service Provider may terminate your access.
+Le Fournisseur de services peut suspendre votre accès à l’Application ou aux services si vous commettez un manquement grave aux présentes conditions. Il vous adressera une notification écrite du manquement et, si celui-ci peut être corrigé, vous disposerez de 14 jours à compter de la réception de cette notification pour y remédier. Si vous ne remédiez pas au manquement dans ce délai, le Fournisseur de services pourra mettre fin à votre accès.
 
-The Service Provider may suspend or terminate your access immediately without notice if you violate applicable law, infringe intellectual property rights, or engage in activity that could cause harm to other users or the Service Provider.
+Le Fournisseur de services peut suspendre ou résilier immédiatement votre accès, sans préavis, si vous enfreignez la loi applicable, portez atteinte à des droits de propriété intellectuelle ou adoptez un comportement susceptible de nuire à d’autres utilisateurs ou au Fournisseur de services.
 
-Upon termination, your right to use the Application will end and you must delete all copies from your devices.
+À la résiliation, votre droit d’utiliser l’Application prend fin et vous devez supprimer toutes les copies présentes sur vos appareils.
 
-By accessing and using this Application, you represent that you are legally permitted to use it in your jurisdiction. You must be at least 16 years of age (the age of digital consent in your jurisdiction) to use the Application. If you are below 16, a parent or legal guardian must review and accept these Terms on your behalf.
+En accédant à l’Application et en l’utilisant, vous déclarez être légalement autorisé à le faire dans votre juridiction. Vous devez être âgé d’au moins 16 ans (âge du consentement numérique dans votre juridiction) pour utiliser l’Application. Si vous avez moins de 16 ans, un parent ou un représentant légal doit lire et accepter les présentes conditions en votre nom.
 
-Unauthorized copying, modification of the Application, any part of the Application, or the Service Provider's trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.
+Toute copie ou modification non autorisée de l’Application, de toute partie de celle-ci ou des marques du Fournisseur de services est strictement interdite. Toute tentative d’extraction du code source de l’Application ou de création de versions dérivées est interdite. Tous les droits de marque, droits d’auteur, droits sur les bases de données et autres droits de propriété intellectuelle liés à l’Application demeurent la propriété du Fournisseur de services.
 
-**User-Generated Content and Acceptable Use**
+## Contenu généré par les utilisateurs et utilisation acceptable
 
-If this Application allows users to post, share, or upload content, you agree not to post content that:
+Si l’Application permet aux utilisateurs de publier, partager ou téléverser du contenu, vous vous engagez à ne pas publier de contenu qui :
 
-*   Is illegal or violates third-party intellectual property rights (copyright, trademark, patents)
-*   Is abusive, threatening, harassing, defamatory, or hate speech
-*   Contains discrimination or incitement to violence or illegal activity
-*   Is spam, phishing, or contains malware
-*   Violates the privacy or personal data rights of others
-*   Is misleading, false, or deceptive
-*   Contains explicit violence or sexual content (unless age-gated appropriately)
+- est illégal ou porte atteinte aux droits de propriété intellectuelle de tiers (droit d’auteur, marque, brevet) ;
+- est injurieux, menaçant, harcelant, diffamatoire ou constitue un discours haineux ;
+- comporte de la discrimination ou incite à la violence ou à une activité illégale ;
+- constitue du spam, une tentative d’hameçonnage ou contient un logiciel malveillant ;
+- porte atteinte à la vie privée ou aux droits relatifs aux données personnelles d’autrui ;
+- est trompeur, faux ou mensonger ;
+- contient des images explicites de violence ou à caractère sexuel, sauf si un contrôle d’âge approprié est mis en place.
 
-The Service Provider reserves the right to:
+Le Fournisseur de services se réserve le droit de :
 
-*   Remove or disable access to content that violates these guidelines
-*   Suspend or terminate accounts of users who repeatedly violate these guidelines
-*   Cooperate with law enforcement if illegal content is reported
-*   Moderate, filter, or hide content that violates these Terms, applicable law, or the guidelines set out above
+- supprimer tout contenu qui enfreint ces règles ou en désactiver l’accès ;
+- suspendre ou résilier les comptes des utilisateurs qui enfreignent ces règles de manière répétée ;
+- coopérer avec les autorités chargées de l’application de la loi si un contenu illégal est signalé ;
+- modérer, filtrer ou masquer tout contenu qui enfreint les présentes conditions, la loi applicable ou les règles ci-dessus.
 
-Content submitted through the Application may be visible to other users or to the public, depending on how the Application functions.
+Le contenu soumis par l’intermédiaire de l’Application peut être visible par d’autres utilisateurs ou par le public, selon le fonctionnement de l’Application.
 
-If you believe content violates these Terms, infringes your rights, or is unlawful, you may report it to the Service Provider at damadouiawara@gmail.com. The report should include enough information for the Service Provider to identify the content, evaluate the complaint, and contact you if follow-up is required.
+Si vous estimez qu’un contenu enfreint les présentes conditions, porte atteinte à vos droits ou est illégal, vous pouvez le signaler au Fournisseur de services à damadouiawara@gmail.com. Votre signalement doit fournir suffisamment d’informations pour permettre l’identification du contenu et l’examen de la situation.
 
-Where the Application provides such features, you may also report content, block other users, or mute notifications directly through the Application's interface. The Service Provider will review in-app reports with the same standards described in these Terms.
+Lorsque l’Application propose ces fonctionnalités, vous pouvez également signaler un contenu, bloquer d’autres utilisateurs ou désactiver les notifications directement dans l’interface de l’Application. Le Fournisseur de services examinera les signalements conformément aux présentes conditions et à la loi applicable.
 
-The Service Provider may review reported content, request additional information where necessary, remove or restrict access to content, and take action against the responsible account where appropriate. Users affected by moderation decisions may contact the Service Provider at damadouiawara@gmail.com to request further review. The Service Provider will respond to appeals within a reasonable period and provide the reasons for any upheld moderation decision, subject to applicable law.
+Le Fournisseur de services peut examiner les contenus signalés, demander des informations supplémentaires si nécessaire, supprimer un contenu ou en restreindre l’accès, et prendre des mesures à l’encontre du compte responsable lorsque cela est approprié.
 
-By submitting User-Generated Content you grant the Service Provider a non-exclusive, worldwide, royalty-free license to use, reproduce, distribute, prepare derivative works of, display and perform the content in connection with the Application and the Service Provider's business. This license does not grant the Service Provider the right to sell or sublicense your content to third parties independently of the Application. You represent and warrant that you own or control all rights in the content you post and that use of the content does not violate these Terms or applicable law.
+En soumettant du contenu généré par les utilisateurs, vous accordez au Fournisseur de services une licence non exclusive, mondiale et libre de redevances lui permettant d’utiliser, de reproduire, de distribuer, de préparer des œuvres dérivées, d’afficher et de représenter ce contenu dans la mesure nécessaire au fonctionnement et à la fourniture de l’Application.
 
-Your content may include personal data. Processing of personal data related to User-Generated Content is governed by the Privacy Policy. Do not post personal data of others without their consent.
+Votre contenu peut inclure des données personnelles. Le traitement des données personnelles liées au contenu généré par les utilisateurs est régi par la Politique de confidentialité. Ne publiez pas les données personnelles d’autrui sans son consentement.
 
-The Service Provider is dedicated to ensuring that the Application is as beneficial and efficient as possible. As such, they reserve the right to modify the Application or charge for their services at any time and for any reason. The Service Provider assures you that any charges for the Application or its services will be clearly communicated to you.
+Le Fournisseur de services s’efforce de rendre l’Application aussi utile et efficace que possible. Il se réserve le droit de modifier l’Application ou de facturer ses services, à tout moment et pour quelque raison que ce soit. Les frais liés à l’Application ou à ses services vous seront clairement communiqués.
 
-The Application stores and processes personal data that you have provided to the Service Provider in order to provide the Service. It is your responsibility to maintain the security of your mobile device, Windows device, or computer and access to the Application.
+L’Application stocke et traite les données personnelles que vous avez fournies au Fournisseur de services afin de fournir le service. Il vous appartient de préserver la sécurité de votre appareil et de l’accès à l’Application.
 
-The Service Provider strongly advises against jailbreaking or rooting your mobile device, Windows device, or computer, which involves removing software restrictions and limitations imposed by the official operating system of your mobile device, Windows device, or computer. Such actions could expose your mobile device, Windows device, or computer to malware, viruses, malicious programs, compromise your mobile device, Windows device, or computer's security features, and may result in the Application not functioning correctly or at all.
+Le Fournisseur de services déconseille fortement le débridage (jailbreak) ou le déverrouillage des privilèges (root) de votre appareil mobile, appareil Windows ou ordinateur, opérations qui suppriment les restrictions logicielles imposées par le système d’exploitation. Elles peuvent exposer votre appareil à des risques de sécurité et empêcher le bon fonctionnement de l’Application.
 
-Third Party Services
+### Services tiers
 
-*   [Google Play Services](https://policies.google.com/terms)
-*   [AdMob](https://developers.google.com/admob/terms)
-*   [Google Analytics for Firebase](https://www.google.com/analytics/terms/)
-*   [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+- [Google Play Services](https://policies.google.com/terms)
+- [AdMob](https://developers.google.com/admob/terms)
+- [Google Analytics pour Firebase](https://www.google.com/analytics/terms/)
+- [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
 
-Please be aware that the Service Provider does not assume responsibility for certain aspects. Some functions of the Application require an active internet connection, which can be Wi-Fi or provided by your mobile network provider. The Service Provider cannot be held responsible if the Application does not function at full capacity due to lack of access to Wi-Fi or if you have exhausted your data allowance.
+Certaines fonctionnalités de l’Application nécessitent une connexion Internet active, par Wi-Fi ou par réseau mobile. Le Fournisseur de services ne peut garantir le fonctionnement de l’Application en l’absence de connexion ou en cas d’indisponibilité du réseau.
 
-If you are using the application outside of a Wi-Fi area, please be aware that your mobile network provider's agreement terms still apply. Consequently, you may incur charges from your mobile provider for data usage during the connection to the application, or other third-party charges. By using the application, you accept responsibility for any such charges, including roaming data charges if you use the application outside of your home territory (i.e., region or country) without disabling data roaming. If you are not the bill payer for the device on which you are using the application, they assume that you have obtained permission from the bill payer.
+Si vous utilisez l’Application hors d’une zone Wi-Fi, les conditions de votre opérateur mobile continuent de s’appliquer. Des frais de données ou d’autres frais facturés par votre opérateur peuvent donc vous être imputés. Vous êtes responsable de ces frais, y compris des frais d’itinérance lorsque vous utilisez l’Application à l’étranger.
 
-Please be aware that the Service Provider does not assume responsibility for certain aspects. Some functions of the Application require an active internet connection. The Service Provider cannot be held responsible if the Application does not function at full capacity due to lack of access to the internet or if you have exhausted your data allowance.
+De même, les conditions de votre fournisseur d’accès à Internet restent applicables et des frais liés à l’utilisation des données peuvent vous être facturés.
 
-If you are using the Application, please be aware that your internet service provider's agreement terms still apply. Consequently, you may incur charges from your internet provider for data usage during the use of the Application. By using the Application, you accept responsibility for any such charges.
+Le Fournisseur de services ne peut pas toujours être tenu responsable de votre utilisation de l’Application. Il vous appartient notamment de veiller à ce que votre appareil soit chargé. Si votre appareil est déchargé et que vous ne pouvez pas accéder au service, le Fournisseur de services ne pourra en être tenu responsable.
 
-Similarly, the Service Provider cannot always assume responsibility for your usage of the application. For instance, it is your responsibility to ensure that your device remains charged. If your device runs out of battery and you are unable to access the Service, the Service Provider cannot be held responsible.
+Aucune disposition des présentes conditions ne limite les droits dont vous bénéficiez en vertu des lois applicables en matière de protection des consommateurs et auxquels il ne peut être légalement dérogé.
 
-Nothing in these Terms shall limit any rights you have under applicable consumer protection laws that cannot be lawfully excluded.
+## Limitation de responsabilité
 
-**Limitation of Liability**
+Dans toute la mesure permise par la loi, le Fournisseur de services ne pourra être tenu responsable des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, notamment des pertes de bénéfices, de données ou d’opportunités, résultant de l’utilisation de l’Application ou s’y rapportant.
 
-To the fullest extent permitted by law, the Service Provider shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to lost profits, data loss, or business interruption, even if advised of the possibility of such damages.
+Toutefois, la responsabilité du Fournisseur de services demeure entière en cas de :
 
-However, the Service Provider retains full liability for:
+- décès ou dommages corporels causés par sa négligence ;
+- fraude ou déclaration frauduleuse ;
+- toute autre responsabilité qui ne peut être exclue ou limitée en vertu de la loi applicable.
 
-*   Death or personal injury caused by negligence
-*   Fraud or fraudulent misrepresentation
-*   Any other liability that cannot be excluded or limited under applicable law
+Dans toute la mesure permise par la loi, la responsabilité totale du Fournisseur de services pour toute réclamation ne dépassera pas le montant que vous lui avez payé pour l’Application au cours des 12 mois précédant l’événement à l’origine de la réclamation.
 
-To the fullest extent permitted by law, the total liability of the Service Provider for any claim shall not exceed the amount paid by you to the Service Provider for the Application in the 12 months preceding the claim, or the minimum amount that must be paid under applicable law, whichever is greater. If the Application is provided free of charge, this means the Service Provider's liability is limited to the minimum amount permitted by applicable law.
+Le Fournisseur de services n’assume aucune responsabilité pour les pertes, directes ou indirectes, résultant du fait que vous vous fiez entièrement à des informations de tiers fournies par l’intermédiaire de l’Application, ni pour les problèmes liés à ces services tiers.
 
-The Service Provider accepts no liability for any loss, direct or indirect, that you experience as a result of relying entirely on third-party information provided through this Application, or for inaccuracies in content provided by third parties.
+## Indemnisation
 
-**Indemnification**
+Dans toute la mesure permise par la loi, vous acceptez d’indemniser le Fournisseur de services, ses sociétés affiliées, dirigeants, administrateurs, employés et mandataires, et de les dégager de toute responsabilité concernant les réclamations, responsabilités, dommages, pertes et dépenses (y compris les frais juridiques raisonnables) résultant de votre utilisation de l’Application ou de la violation des présentes conditions.
 
-To the fullest extent permitted by law, you agree to indemnify and hold harmless the Service Provider, its affiliates, officers, directors, employees and agents from and against any claims, liabilities, damages, losses and expenses, including reasonable legal fees, arising out of or directly related to your breach of these Terms or your intentional misuse of the Application, including User-Generated Content you submit in violation of these Terms.
+Cette obligation d’indemnisation ne s’applique pas aux réclamations résultant de la négligence propre du Fournisseur de services, d’un manquement de sa part aux présentes conditions ou d’une violation de la loi applicable. Dans les juridictions où l’indemnisation par un consommateur est limitée, la présente clause s’applique uniquement dans la mesure autorisée par la loi.
 
-This indemnification does not apply to claims arising from the Service Provider's own negligence, breach of these Terms, or violation of applicable law. In jurisdictions where consumer indemnification is restricted by law, this clause shall be limited to the maximum extent permitted.
+Le Fournisseur de services peut mettre à jour l’Application. L’Application est actuellement disponible conformément aux exigences du système d’exploitation et peut évoluer pour répondre à de nouvelles exigences ou fonctionner avec des systèmes supplémentaires. Il vous appartient d’installer les mises à jour proposées. Le Fournisseur de services ne garantit pas la disponibilité permanente de l’Application ni la compatibilité avec toutes les versions des systèmes d’exploitation.
 
-The Service Provider may wish to update the application at some point. The application is currently available as per the requirements for the operating system (and for any additional systems they decide to extend the availability of the application to) may change, and you will need to download the updates if you want to continue using the application. The Service Provider does not guarantee that it will always update the application so that it is relevant to you and/or compatible with the particular operating system version installed on your device. You should accept updates when offered; if you choose not to, the Service Provider may cease to support earlier versions and the Application may not function properly. The Service Provider may also wish to cease providing the application and may terminate its use at any time without providing termination notice to you. Unless they inform you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must cease using the application, and (if necessary) delete it from your device.
+## Droit applicable et juridiction
 
-**Governing Law and Jurisdiction**  
+Les présentes conditions sont régies par les lois de la juridiction dans laquelle le Fournisseur de services est établi, à l’exclusion des règles relatives aux conflits de lois, sauf dans la mesure où les règles impératives de protection des consommateurs en disposent autrement.
 
-These Terms and Conditions are governed by the laws of the jurisdiction in which the Service Provider is established, excluding conflict of law rules, except to the extent mandatory consumer protection laws provide otherwise.
+Tout litige découlant des présentes conditions ou s’y rapportant sera porté devant les tribunaux compétents conformément à la loi applicable. La présente clause ne limite aucun droit que vous pourriez avoir de saisir les tribunaux de votre lieu de résidence lorsque la loi applicable vous le permet.
 
-Any dispute arising out of or relating to these Terms will be brought before the courts that have jurisdiction under applicable law. Nothing in this clause limits any rights you may have to bring a claim in a court that is competent under mandatory law.
+## Conformité au règlement sur les services numériques (DSA)
 
-**DSA Compliance (Digital Services Act)**  
+Si l’Application constitue un service intermédiaire au sens du règlement sur les services numériques (règlement (UE) 2022/2065, « DSA »), les dispositions suivantes s’appliquent en complément des conditions ci-dessus.
 
-If the Application is an intermediary service as defined under the Digital Services Act (Regulation (EU) 2022/2065, "DSA"), the following provisions apply in addition to the terms above.
+**Point de contact :** le Fournisseur de services maintient un point de contact unique pour communiquer directement avec les autorités de l’Union européenne et les destinataires du service. Il est joignable à damadouiawara@gmail.com. Si le Fournisseur de services est établi en dehors de l’Union européenne, un représentant légal dans l’UE a été désigné conformément à l’article 13 du DSA.
 
-Point of Contact: The Service Provider maintains a single point of contact for direct communication with EU authorities and recipients of the service, reachable at damadouiawara@gmail.com. Where the Service Provider is established outside the European Union, a legal representative in the EU has been designated in accordance with Article 13 of the DSA.
+**Modération des contenus et motivation des décisions :** lorsque le Fournisseur de services restreint l’accès à un contenu, suspend ou résilie un compte, ou limite autrement la disponibilité des fonctionnalités de l’Application, il communique à l’utilisateur concerné une motivation claire et précise. Celle-ci indique la nature de la restriction, son fondement légal ou contractuel et les voies de recours disponibles, conformément à l’article 17 du DSA.
 
-Content Moderation and Statement of Reasons: When the Service Provider restricts access to content, suspends or terminates an account, or otherwise limits the availability of the Application's features, a clear and specific statement of reasons will be provided to the affected user. The statement will include the nature of the restriction, the legal or contractual basis for the decision, and information on available redress mechanisms, in accordance with Article 17 of the DSA.
+**Notification et action :** les utilisateurs et les tiers peuvent signaler des contenus présumés illicites en utilisant les coordonnées indiquées dans les présentes conditions. Le Fournisseur de services traite ces signalements rapidement et avec diligence, sans prise de décision automatisée lorsque les circonstances exigent un examen humain. Les signalements sont confirmés par voie électronique et la décision est communiquée sans retard injustifié, conformément à l’article 16 du DSA.
 
-Notice and Action: Users and third parties may submit notices of allegedly illegal content through the contact details provided in these Terms. The Service Provider will process notices promptly, diligently, and without automated decision-making where the circumstances require human review. Notices will be acknowledged electronically and a decision communicated without undue delay, in accordance with Article 16 of the DSA.
+**Règlement extrajudiciaire des litiges :** les litiges concernant les décisions de modération, notamment les décisions de restriction de contenu ou de suspension de compte, peuvent être soumis à un organisme de règlement extrajudiciaire certifié conformément à l’article 21 du DSA. Le Fournisseur de services coopérera de bonne foi avec ces organismes. Le recours à ce mode de règlement ne porte pas atteinte à votre droit de saisir les tribunaux.
 
-Out-of-Court Dispute Settlement: Disputes regarding content moderation decisions, including decisions to restrict content or suspend accounts, may be submitted to an out-of-court dispute settlement body certified in accordance with Article 21 of the DSA. The Service Provider will engage with such bodies in good faith. Use of out-of-court dispute settlement does not affect your right to seek judicial remedy under applicable law.
+**Rapports de transparence :** le Fournisseur de services publie périodiquement des rapports de transparence sur ses activités de modération, notamment le nombre de signalements reçus, les mesures prises et les moyens automatisés utilisés, conformément à l’article 24 du DSA. Ces rapports peuvent être demandés à damadouiawara@gmail.com.
 
-Transparency Reporting: The Service Provider publishes periodic transparency reports covering content moderation activities, including the volume of notices received, actions taken, and automated means used, in accordance with Article 24 of the DSA. Reports are made available upon request at damadouiawara@gmail.com.
+Ces dispositions du DSA s’appliquent dans la mesure où l’Application constitue un service intermédiaire au sens du DSA. Elles ne remplacent ni ne limitent les droits ou obligations découlant de la législation applicable en matière de protection des consommateurs ou des données.
 
-These DSA provisions apply to the extent that the Application qualifies as an intermediary service under the DSA and does not replace or limit any rights or obligations under applicable consumer protection or data protection law.
+## Divisibilité
 
-**Severability**
+Si une disposition des présentes conditions est jugée invalide, illégale ou inapplicable par un tribunal compétent, elle sera modifiée dans la mesure minimale nécessaire pour la rendre valide et applicable. Les autres dispositions resteront pleinement en vigueur.
 
-If any provision of these Terms and Conditions is held to be invalid, illegal, or unenforceable by a court of competent jurisdiction, such provision shall be modified to the minimum extent necessary to make it valid and enforceable, and the remaining provisions of these Terms shall remain in full force and effect.
+## Intégralité de l’accord
 
-**Entire Agreement**
+Les présentes conditions, conjointement avec la Politique de confidentialité, constituent l’intégralité de l’accord entre vous et le Fournisseur de services concernant votre utilisation de l’Application et remplacent tout accord ou toute entente antérieurs à ce sujet.
 
-These Terms and Conditions, together with the Privacy Policy, constitute the entire agreement between you and the Service Provider concerning your use of the Application, superseding any prior agreements or understandings.
+## Modifications des présentes conditions
 
-**Changes to These Terms and Conditions**
+Le Fournisseur de services peut mettre à jour périodiquement les présentes conditions. Nous vous invitons donc à consulter régulièrement cette page. Toute modification sera publiée sur cette page.
 
-The Service Provider may periodically update their Terms and Conditions. Therefore, you are advised to review this page regularly for any changes. The Service Provider will notify you of any changes by posting the new Terms and Conditions on this page.
+Les versions précédentes des présentes conditions seront conservées et pourront être obtenues sur demande auprès du Fournisseur de services à damadouiawara@gmail.com.
 
-Previous versions of these Terms and Conditions will be maintained and made available upon request by contacting the Service Provider at damadouiawara@gmail.com.
+Les présentes conditions générales entrent en vigueur le 3 décembre 2026.
 
-These terms and conditions are effective as of 2026-12-03
+## Nous contacter
 
-**Contact Us**
+Pour toute question ou suggestion concernant les présentes conditions générales, veuillez contacter le Fournisseur de services à damadouiawara@gmail.com.
 
-If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at damadouiawara@gmail.com.
+---
 
-* * *
-
-<span>This Terms & Conditions page was generated by</span> [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Cette page de conditions générales a été générée par [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).

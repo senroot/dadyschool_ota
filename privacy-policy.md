@@ -1,122 +1,124 @@
-**Privacy Policy**
+# Politique de confidentialité
 
-This privacy policy applies to the DADDY'S SCHOOL app for mobile devices, Windows devices, and web browsers, together with any related services operated by Amadou Diawara (collectively, the "Application"). Amadou Diawara is hereby referred to as the "Service Provider".
+La présente politique de confidentialité s’applique à l’application DADDY'S SCHOOL pour appareils mobiles, appareils Windows et navigateurs Web, ainsi qu’aux services associés exploités par Amadou Diawara (collectivement, l’« Application »). Amadou Diawara est ci-après désigné le « Fournisseur de services ».
 
-**Information Collection and Use**
+En téléchargeant ou en utilisant l’Application, vous acceptez les pratiques décrites dans cette politique de confidentialité. Veuillez la lire attentivement.
 
-The Application collects information when you download and use it. This information may include information such as
+## Collecte et utilisation des informations
 
-*   Your device's Internet Protocol address
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   your operating system you use
+L’Application collecte des informations lorsque vous la téléchargez et l’utilisez. Ces informations peuvent notamment inclure :
 
-**Cookies and tracking technologies**
+- l’adresse IP de votre appareil ;
+- les pages de l’Application que vous consultez, ainsi que la date, l’heure et la durée de vos visites ;
+- le temps passé sur l’Application ;
+- le système d’exploitation que vous utilisez.
 
-The Application or its third-party SDKs may use cookies, SDKs, pixels, and similar technologies to support functionality, analytics, or service delivery. Where required by applicable law, the Service Provider will obtain consent before using non-essential tracking technologies.
+## Cookies et technologies de suivi
 
-**Location Information**
+L’Application ou les SDK de ses fournisseurs tiers peuvent utiliser des cookies, SDK, pixels et technologies similaires afin d’assurer certaines fonctionnalités, d’effectuer des analyses ou de fournir les services. Lorsque la loi applicable l’exige, le Fournisseur de services vous demandera votre consentement avant d’utiliser ces technologies. Vous pouvez également gérer les cookies dans les paramètres de votre navigateur ou de votre appareil, sachant que certaines fonctionnalités pourraient alors ne plus fonctionner correctement.
 
-The Application collects your device's location to provide location-based features, improve the Application, and support related services.
+## Informations de localisation
 
-*   Geolocation Services: The Service Provider may use location data to provide location-based features or content.
-*   Analytics and Improvements: Aggregated location data may help the Service Provider understand usage patterns and improve performance.
-*   Third-Party Services: Location data may be shared with third-party services used to support Application functionality, subject to this privacy policy and applicable law.
+L’Application collecte la localisation de votre appareil afin de proposer des fonctionnalités fondées sur la localisation, d’améliorer l’Application et de soutenir les services associés.
 
-**Your Rights**
+- **Services de géolocalisation :** le Fournisseur de services peut utiliser les données de localisation pour fournir des fonctionnalités ou du contenu adaptés à votre emplacement.
+- **Analyses et améliorations :** des données de localisation agrégées peuvent aider le Fournisseur de services à comprendre les habitudes d’utilisation et à améliorer les performances.
+- **Services tiers :** les données de localisation peuvent être communiquées aux services tiers nécessaires au fonctionnement de l’Application, conformément à la présente politique et à la loi applicable.
 
-You may request access to, correction of, or deletion of your personal data held by the Service Provider. To exercise these rights, or to withdraw consent where processing is based on consent, contact the Service Provider at damadouiawara@gmail.com.
+## Vos droits
 
-**Your California privacy rights (CCPA/CPRA)**
+Vous pouvez demander l’accès à vos données personnelles détenues par le Fournisseur de services, leur rectification ou leur suppression. Pour exercer ces droits ou retirer votre consentement lorsque le traitement repose sur celui-ci, contactez le Fournisseur de services à l’adresse damadouiawara@gmail.com. Votre demande sera traitée conformément à la loi applicable.
 
-If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information, and the right to non-discrimination for exercising these rights. To exercise your CCPA/CPRA rights, contact the Service Provider at damadouiawara@gmail.com.
+## Vos droits à la vie privée en Californie (CCPA/CPRA)
 
-The Service Provider may use the information you provide to send important information, required notices, and, where permitted by law, marketing communications.
+Si vous résidez en Californie, vous pouvez notamment avoir le droit de savoir quelles informations personnelles sont collectées, de demander leur suppression et de vous opposer à la vente ou au partage de ces informations, sous réserve des exceptions prévues par la loi. Pour exercer ces droits, contactez le Fournisseur de services à damadouiawara@gmail.com. Le Fournisseur de services ne vous fera pas subir de discrimination pour l’exercice de vos droits.
 
-For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information, including but not limited to phone, Email, first name, last name. The information the Service Provider requests will be retained and used as described in this privacy policy.
+Le Fournisseur de services peut utiliser les informations que vous lui communiquez pour vous envoyer des informations importantes et des avis nécessaires ainsi que, lorsque la loi l’autorise, des communications commerciales.
 
-**Third Party Access**
+Pour améliorer votre expérience d’utilisation, le Fournisseur de services peut vous demander certaines informations permettant de vous identifier, notamment votre numéro de téléphone, votre adresse e-mail, vos nom et prénom, votre adresse ou d’autres informations pertinentes. Les informations demandées seront utilisées conformément à la présente politique.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+## Accès de tiers aux données
 
-**International Data Transfers**
+Seules des données agrégées et anonymisées sont périodiquement transmises à des services externes afin d’aider le Fournisseur de services à améliorer l’Application et ses services. Le Fournisseur de services peut partager vos informations avec des prestataires tiers qui fournissent des services en son nom, dans la mesure nécessaire à ces services et conformément aux garanties applicables.
 
-The Service Provider or its third-party service providers may transfer personal data to countries outside your country of residence, including outside the European Economic Area (EEA). Where applicable law requires safeguards for international transfers, the Service Provider will use appropriate mechanisms.
+## Transferts internationaux de données
 
-*   Standard Contractual Clauses (SCCs) approved by the European Commission
-*   Adequacy decisions or other legally recognized transfer mechanisms
-*   Your consent, where required and legally permitted
+Le Fournisseur de services ou ses prestataires tiers peuvent transférer des données personnelles vers des pays autres que votre pays de résidence, y compris vers des pays situés en dehors de l’Espace économique européen (EEE). Lorsque la loi applicable l’exige, ces transferts sont encadrés par des garanties appropriées, telles que :
 
-Data protection laws in other countries may differ from those in your jurisdiction. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.
+- les clauses contractuelles types approuvées par la Commission européenne ;
+- les décisions d’adéquation ou d’autres mécanismes de transfert reconnus par la loi ;
+- votre consentement, lorsque celui-ci est requis et légalement autorisé.
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+Les lois sur la protection des données peuvent différer d’un pays à l’autre. Lorsque la loi l’exige, le Fournisseur de services mettra en place les garanties nécessaires et recueillera tout consentement requis.
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [AdMob](https://policies.google.com/technologies/partner-sites)
-*   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+L’Application utilise des services tiers qui disposent de leur propre politique de confidentialité concernant le traitement des données :
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+- [Google Play Services](https://www.google.com/policies/privacy/)
+- [AdMob](https://policies.google.com/technologies/partner-sites)
+- [Google Analytics pour Firebase](https://firebase.google.com/support/privacy)
+- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.
+Le Fournisseur de services peut divulguer les informations que vous fournissez et les informations collectées automatiquement :
 
-**Opt-Out Rights**
+- si la loi l’exige, par exemple pour répondre à une assignation ou à une procédure judiciaire similaire ;
+- s’il estime de bonne foi que cette divulgation est nécessaire pour protéger ses droits, votre sécurité ou celle d’autrui, enquêter sur une fraude ou répondre à une demande d’une autorité publique ;
+- à des prestataires de confiance qui agissent pour son compte, n’utilisent pas ces informations à leurs propres fins et ont accepté de respecter les règles applicables en matière de protection des données.
 
-You can stop further collection of information from your mobile device, Windows device, or computer by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
+## Opposition à la collecte
 
-You can stop further collection of information from your device by ceasing to use the website. Ceasing to use will stop the website from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
+Vous pouvez empêcher toute collecte ultérieure d’informations depuis votre appareil mobile, appareil Windows ou ordinateur en désinstallant l’Application. La désinstallation mettra fin à la collecte par l’Application depuis cet appareil, mais ne supprimera pas nécessairement les données déjà recueillies.
 
-To request deletion of your personal data, to withdraw consent, or to exercise any of your rights, contact the Service Provider at damadouiawara@gmail.com.
+Vous pouvez empêcher la collecte ultérieure d’informations depuis votre appareil en cessant d’utiliser le site Web. Cela mettra fin à la collecte liée à votre utilisation du site, mais ne supprimera pas automatiquement les données déjà recueillies.
 
-**Data Retention Policy**
+Pour demander la suppression de vos données personnelles, retirer votre consentement ou exercer l’un de vos droits, contactez le Fournisseur de services à damadouiawara@gmail.com.
 
-The Service Provider retains personal data based on its necessity for the stated purposes:
+## Durée de conservation des données
 
-*   User Provided Data: Retained for the duration of your use of the Application plus 12 months thereafter, unless longer retention is required by law
-*   Automatically Collected Data: Retained for up to 24 months from collection, unless longer retention is required for legal compliance
-*   Aggregated and Anonymized Data: Retained indefinitely as it no longer identifies you
-*   Data required for legal compliance: Retained as long as required by applicable law
+Le Fournisseur de services conserve les données personnelles aussi longtemps que nécessaire aux fins indiquées :
 
-You may request deletion of your personal data, subject to any legal obligation to retain it. If you want the Service Provider to delete User Provided Data submitted through the Application, please contact them at damadouiawara@gmail.com. Please note that some User Provided Data may be required for the Application to function properly.
+- **Données que vous fournissez :** pendant la durée d’utilisation de l’Application, puis 12 mois supplémentaires, sauf si une durée plus longue est exigée par la loi ;
+- **Données collectées automatiquement :** jusqu’à 24 mois à compter de leur collecte, sauf si une conservation plus longue est nécessaire pour respecter la loi ;
+- **Données agrégées et anonymisées :** sans limite de durée, puisqu’elles ne permettent plus de vous identifier ;
+- **Données nécessaires au respect de la loi :** pendant la durée imposée par la loi applicable.
 
-**Data Deletion**
+Vous pouvez demander la suppression de vos données personnelles, sous réserve de toute obligation légale de conservation. Pour demander la suppression des données que vous avez fournies par l’intermédiaire de l’Application, contactez le Fournisseur de services à damadouiawara@gmail.com. Certaines de ces données peuvent être nécessaires au bon fonctionnement de l’Application.
 
-You can request deletion of your personal data or account by contacting the Service Provider at damadouiawara@gmail.com. The Service Provider will process your request within the timeframes required by applicable law.
+## Suppression des données
 
-Upon verification of your identity, the Service Provider will delete your personal data from its systems, except where retention is required for legal compliance or legitimate business purposes.
+Vous pouvez demander la suppression de vos données personnelles ou de votre compte en contactant le Fournisseur de services à damadouiawara@gmail.com. Votre demande sera traitée dans les délais prévus par la loi applicable.
 
-**Children**
+Après vérification de votre identité, le Fournisseur de services supprimera vos données personnelles de ses systèmes, sauf si leur conservation est nécessaire pour respecter la loi ou des intérêts commerciaux légitimes.
 
-The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit data from children or market the Application to them.
+## Enfants
 
-Where parental or guardian consent is required under applicable law, the Application is not intended for use without that consent. The Service Provider does not knowingly collect personally identifiable information from children under 16 years of age in violation of applicable law. In the event the Service Provider discovers that a child has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided the Service Provider with personal information, please contact the Service Provider (damadouiawara@gmail.com) so that they will be able to take the necessary actions.
+L’Application n’est pas destinée aux enfants de moins de 16 ans, ni aux enfants n’ayant pas atteint un âge supérieur fixé par la loi applicable. Le Fournisseur de services ne sollicite pas sciemment les données d’enfants et ne leur destine pas l’Application.
 
-**Security**
+Lorsque la loi applicable exige le consentement d’un parent ou d’un tuteur, l’Application ne doit pas être utilisée sans ce consentement. Le Fournisseur de services ne collecte pas sciemment, en violation de la loi, des informations permettant d’identifier personnellement des enfants de moins de 16 ans. S’il découvre qu’un enfant lui a communiqué des informations personnelles, il les supprimera immédiatement de ses serveurs. Si vous êtes parent ou tuteur et pensez que votre enfant a communiqué des informations personnelles au Fournisseur de services, veuillez le contacter à damadouiawara@gmail.com afin que les mesures nécessaires soient prises.
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+## Sécurité
 
-**Data Breach Notification**
+Le Fournisseur de services veille à préserver la confidentialité de vos informations. Il met en œuvre des mesures de protection physiques, électroniques et organisationnelles pour protéger les informations qu’il traite et conserve.
 
-If a data breach occurs that affects your personal data, the Service Provider will notify you in accordance with applicable legal requirements, including, where required, providing information about the nature of the breach and the steps being taken to address it.
+## Notification des violations de données
 
-**Changes**
+En cas de violation de données affectant vos données personnelles, le Fournisseur de services vous en informera conformément aux exigences légales applicables, notamment, lorsque cela est requis, en vous communiquant la nature de la violation et les mesures prises pour y remédier.
 
-The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.
+## Modifications de la présente politique
 
-Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at damadouiawara@gmail.com.
+Le Fournisseur de services peut mettre à jour cette politique de confidentialité. Il vous informera des modifications importantes en publiant une version mise à jour accompagnée de sa date d’entrée en vigueur. Lorsque la loi l’exige, il sollicitera votre consentement avant l’entrée en vigueur de ces modifications.
 
-This privacy policy is effective as of 2026-12-03
+Les versions précédentes de cette politique seront conservées et pourront être obtenues sur demande auprès du Fournisseur de services à damadouiawara@gmail.com.
 
-**Your Consent**
+La présente politique de confidentialité entre en vigueur le 3 décembre 2026.
 
-Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.
+## Votre consentement
 
-**Contact Us**
+Lorsque le traitement repose sur votre consentement, vous le donnez en activant volontairement la fonctionnalité concernée ou en effectuant l’action correspondante. Vous pouvez retirer votre consentement à tout moment, sans que cela affecte les traitements effectués avant ce retrait. Les traitements reposant sur d’autres bases légales sont réalisés comme indiqué ci-dessus.
 
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at damadouiawara@gmail.com.
+## Nous contacter
 
-* * *
+Pour toute question concernant la confidentialité lors de l’utilisation de l’Application ou les pratiques décrites dans cette politique, veuillez contacter le Fournisseur de services par e-mail à damadouiawara@gmail.com.
 
-<span>This privacy policy page was generated by</span> [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+---
+
+Cette page de politique de confidentialité a été générée par [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).
