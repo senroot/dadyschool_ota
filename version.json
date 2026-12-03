@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.0/apprenti_savoir-0.1.0.apk",
-  "sha256": "e0bf1e289eb6b56215842a681009da20f622aa0d12e00336b5ec6a96211197fe",
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.1/apprenti_savoir-0.1.1.apk",
+  "sha256": "f2ffe4dcc80e85e30be86bc529a73b45e0738c62515cfa520786296cd7f1e254",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Version initiale : nouveau logo, splash animé, thème aux couleurs du logo, aide et support, mises à jour intégrées."
+  "body": "Correction de l'icône adaptative Android (logo complet, texte non rogné) et icône ronde. Thème aux couleurs du logo, aide et support, mises à jour intégrées."
 }
