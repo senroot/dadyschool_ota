@@ -44,12 +44,3 @@ GITHUB_TOKEN=... python3 scripts/publish_ota.py \
 
 Le script crée la release, envoie l'APK, calcule le SHA-256 et met à jour
 `version.json`. Ajouter `--mandatory` pour une mise à jour obligatoire.
-
-## Règles importantes
-
-- Toujours signer les APK avec **la même keystore** que l'application
-  installée, sinon Android refuse la mise à jour (« certificat ne correspond
-  pas »).
-- Le `versionCode` doit **toujours augmenter**.
-- Ne jamais committer la keystore ni les mots de passe dans ce dépôt.
-- Le jeton GitHub utilisé pour publier doit rester secret.
