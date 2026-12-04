@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.2/apprenti_savoir-0.1.2.apk",
-  "sha256": "0af40ea2c594a30e86b4c5c3e69014895cea6fc5f7bf42bb458559f8047041e5",
+  "versionCode": 4,
+  "versionName": "0.1.3",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.3/Daddy_s_School-0.1.3.apk",
+  "sha256": "8d77e8167c0e6f129dceb06c1137f6528617684e9a520751faf1b893637a4ac3",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Conditions d'utilisation et politique de confidentialité accessibles depuis la connexion, l'inscription et À propos. Vérification des mises à jour plus robuste (miroirs) et message d'erreur précis."
+  "body": "Nouvelle interface violette, lecture des documents légaux dans l'application et mise à jour des contacts d'assistance."
 }
