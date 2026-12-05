@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.5/Daddy_s_School-0.1.5.apk",
-  "sha256": "ce6899b018e2c2e6019ea3c02de0417d3041c7aee7b9b1692f8a359f4de1e953",
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.6/Daddy_s_School-0.1.6.apk",
+  "sha256": "899af7287efea760cc875f8cc66b4c5982d69dd0a9a8098017f50a3678ae664e",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Suivi parent et missions corrigés, quota par matière, logs détaillés et guide de première connexion."
+  "body": "Correctif critique: écran blanc au démarrage après la 0.1.5. Session élève unifiée et guide parent fiabilisé."
 }
