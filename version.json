@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.4/Daddy_s_School-0.1.4.apk",
-  "sha256": "3cc7a4d96758d34ba7e36e8e97360ead36916801b5e9516ff1405a1734b700e5",
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.5/Daddy_s_School-0.1.5.apk",
+  "sha256": "ce6899b018e2c2e6019ea3c02de0417d3041c7aee7b9b1692f8a359f4de1e953",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Correction de l'installation après téléchargement et notifications automatiques de mise à jour."
+  "body": "Suivi parent et missions corrigés, quota par matière, logs détaillés et guide de première connexion."
 }
