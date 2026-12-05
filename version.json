@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.6/Daddy_s_School-0.1.6.apk",
-  "sha256": "899af7287efea760cc875f8cc66b4c5982d69dd0a9a8098017f50a3678ae664e",
+  "versionCode": 8,
+  "versionName": "0.1.7",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.7/Daddy_s_School-0.1.7.apk",
+  "sha256": "1262223ce9f28fdb6c0e1fe66f4fc039324a76a0eaba259473d878cd2d1933bc",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Correctif critique: écran blanc au démarrage après la 0.1.5. Session élève unifiée et guide parent fiabilisé."
+  "body": "Espace Administrateur Fondateur CEO sécurisé : tableau de bord, bilans journalier/hebdomadaire/mensuel et arbitrage des commissions agents."
 }
