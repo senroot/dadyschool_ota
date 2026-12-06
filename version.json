@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1.9",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.9/Daddy_s_School-0.1.9.apk",
-  "sha256": "76be26562df14bbf6e6747f8957c27550a11cdef2680f5cd6af5bf9b7ecaadeb",
+  "versionCode": 11,
+  "versionName": "0.1.10",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.10/Daddy_s_School-0.1.10.apk",
+  "sha256": "5336ddddb9119c715fc3fa3fe20490906a506ba11bc5126fce7d9bfcf919ffbe",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Guide parent interactif sur les vrais écrans, Agenda familial avec rappels, Messagerie avec support technique et chat sécurisé entre contacts mutuels."
+  "body": "Exercices primaire/collège corrigés : Directions CM2 débloqué, affichage lisible sans mots coupés, notes sur 20 cohérentes et graphiques hebdomadaires contenus dans leur cadre."
 }
