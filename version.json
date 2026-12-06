@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.7/Daddy_s_School-0.1.7.apk",
-  "sha256": "1262223ce9f28fdb6c0e1fe66f4fc039324a76a0eaba259473d878cd2d1933bc",
+  "versionCode": 9,
+  "versionName": "0.1.8",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.8/Daddy_s_School-0.1.8.apk",
+  "sha256": "10582c493136757b7d5cf60554d344ec6ea4042f5a9922fb67cb587a12086600",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Espace Administrateur Fondateur CEO sécurisé : tableau de bord, bilans journalier/hebdomadaire/mensuel et arbitrage des commissions agents."
+  "body": "Fiabilité renforcée : vérification des 2 appareils au démarrage et à la connexion, notifications corrigées pour parents et élèves, avatar synchronisé avec la lecture et vocabulaire GEDI plus rassurant."
 }
