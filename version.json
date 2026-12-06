@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "0.1.8",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.8/Daddy_s_School-0.1.8.apk",
-  "sha256": "10582c493136757b7d5cf60554d344ec6ea4042f5a9922fb67cb587a12086600",
+  "versionCode": 10,
+  "versionName": "0.1.9",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.9/Daddy_s_School-0.1.9.apk",
+  "sha256": "76be26562df14bbf6e6747f8957c27550a11cdef2680f5cd6af5bf9b7ecaadeb",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Fiabilité renforcée : vérification des 2 appareils au démarrage et à la connexion, notifications corrigées pour parents et élèves, avatar synchronisé avec la lecture et vocabulaire GEDI plus rassurant."
+  "body": "Guide parent interactif sur les vrais écrans, Agenda familial avec rappels, Messagerie avec support technique et chat sécurisé entre contacts mutuels."
 }
