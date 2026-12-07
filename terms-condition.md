@@ -1,89 +1,109 @@
 # Conditions générales d’utilisation — Daddy's School
 
-**Dernière mise à jour : 3 décembre 2026**
+**Dernière mise à jour : 6 décembre 2026**
 
-Les présentes conditions régissent l’accès à l’application **Daddy's School** et son utilisation par les parents, représentants légaux et élèves (l’« Application »). Le service est exploité par Amadou Diawara (le « Fournisseur »). En créant un compte ou en utilisant l’Application, vous acceptez ces conditions. Si vous ne les acceptez pas, n’utilisez pas le service.
+Les présentes conditions générales d’utilisation (les « Conditions ») encadrent l’accès et l’utilisation de l’application **Daddy's School** (l’« Application »). L’Application est administrée et détenue par **Thierno Malick Camara**, sous l’égide de **Sénégal Trading Compagny** (le « Propriétaire »). **Amadou Diawara** intervient comme **développeur associé**. En créant un compte ou en utilisant l’Application, vous acceptez ces Conditions. Si vous ne les acceptez pas, n’utilisez pas le service.
 
 ## 1. Objet du service
 
-Daddy's School est une application éducative proposant des cours, exercices et quiz, notamment en français, mathématiques et anglais, pour des élèves de la maternelle au collège. Elle permet aux parents de créer des profils d’élèves et de suivre certaines activités et progressions. Les contenus et fonctionnalités peuvent évoluer.
+Daddy's School propose des cours, exercices, quiz, jeux éducatifs et outils d’accompagnement parental pour des élèves de la maternelle au collège. Le parent peut gérer les profils de ses enfants, consulter leur progression, créer des récompenses familiales, utiliser un agenda et accéder aux fonctionnalités de messagerie disponibles.
 
-L’Application est un outil pédagogique complémentaire ; elle ne remplace ni l’enseignement scolaire, ni les conseils d’un enseignant, ni la supervision d’un parent. Aucun résultat scolaire particulier n’est garanti.
+L’Application complète l’enseignement et l’accompagnement humain ; elle ne remplace ni l’école, ni un enseignant, ni la supervision du parent. Aucun résultat scolaire particulier n’est garanti. Les contenus et fonctionnalités peuvent évoluer pour améliorer le service.
 
 ## 2. Comptes parent et élève
 
-Le parent ou représentant légal crée et gère son compte ainsi que les profils des enfants dont il est responsable. Il doit fournir des informations exactes, garder ses moyens de connexion confidentiels, sécuriser son appareil et signaler rapidement tout accès non autorisé à **damadoudiawara@gmail.com**.
+Le parent ou représentant légal crée et gère son compte ainsi que les profils des enfants dont il est responsable. Il doit fournir des informations exactes, conserver ses moyens de connexion en lieu sûr et signaler rapidement tout accès non autorisé.
 
-Le parent confirme être autorisé à communiquer les données de l’enfant et à accepter les présentes conditions pour son compte lorsque la loi le permet. Il supervise l’utilisation de l’Application par l’enfant et veille à ce que celui-ci n’utilise pas le service sans l’encadrement requis par son âge et la loi applicable. Les élèves ne doivent pas partager leur code secret.
+Le parent déclare être habilité à communiquer les données de l’enfant et à accepter ces Conditions pour son compte lorsque la loi le permet. Il supervise l’utilisation de l’Application par l’enfant et veille à ce que le code secret de l’élève ne soit pas partagé.
 
-Vous devez respecter l’âge minimal et les règles de consentement applicables dans votre pays. Lorsque la loi exige le consentement d’un parent ou représentant légal, l’accès d’un mineur est subordonné à ce consentement.
+Un même compte peut être utilisé sur **deux appareils maximum**. Cette limite contribue à protéger le compte et les données de l’enfant. Le parent peut déconnecter un appareil pour libérer une place.
 
 ## 3. Utilisation autorisée et règles de conduite
 
-Vous pouvez utiliser l’Application à des fins personnelles et éducatives, conformément à ces conditions et à la loi. Il est interdit de :
+Vous pouvez utiliser l’Application à des fins personnelles et éducatives, conformément à la loi et à ces Conditions. Il est interdit de :
 
-- utiliser l’Application à des fins illicites, frauduleuses ou portant atteinte aux droits d’autrui ;
-- perturber le service, contourner ses mesures de sécurité, accéder sans autorisation aux comptes ou systèmes, ou tenter d’en extraire le code source, sauf autorisation impérative de la loi ;
-- copier, redistribuer, modifier ou exploiter commercialement les contenus ou éléments de l’Application sans autorisation, sous réserve des exceptions prévues par la loi ;
-- publier ou transmettre des contenus illégaux, menaçants, harcelants, diffamatoires, discriminatoires, haineux, trompeurs, portant atteinte à la vie privée ou aux droits de propriété intellectuelle, ou contenant un logiciel malveillant ;
-- publier les données personnelles d’un enfant ou d’un tiers sans autorisation valable.
+- utiliser le service à des fins illicites, frauduleuses ou portant atteinte aux droits d’autrui ;
+- contourner les mesures de sécurité, accéder sans autorisation à un compte ou perturber le service ;
+- copier, modifier, revendre ou exploiter commercialement les contenus de l’Application sans autorisation, sous réserve des exceptions prévues par la loi ;
+- transmettre des contenus illégaux, menaçants, harcelants, diffamatoires, discriminatoires, trompeurs ou portant atteinte à la vie privée ;
+- publier les données personnelles d’un enfant ou d’un tiers sans autorisation valable ;
+- contacter un autre parent de manière non sollicitée, abusive ou contraire à la loi.
 
-Si une fonctionnalité permet de poser des questions ou de soumettre du contenu, vous demeurez responsable de ce que vous y saisissez. Ne transmettez pas de données sensibles qui ne sont pas nécessaires au service.
+Vous demeurez responsable des informations et contenus que vous saisissez. Ne communiquez pas de données sensibles qui ne sont pas nécessaires au service.
 
-## 4. Assistant pédagogique automatisé
+## 4. Messagerie, contacts et agenda
 
-Certaines fonctionnalités peuvent utiliser des systèmes automatisés ou un service d’IA pour expliquer une leçon, proposer des fiches ou générer un quiz. Les réponses peuvent être incomplètes ou erronées et doivent être vérifiées par un parent ou un enseignant. Elles ne constituent pas une évaluation officielle ni un avis professionnel. Leur utilisation et le traitement des informations transmis sont décrits dans la Politique de confidentialité.
+Le support technique permet au parent de demander de l’aide à l’équipe autorisée. Les échanges entre parents sont possibles uniquement lorsque **les deux parents ont le numéro de l’autre dans leurs contacts et ont accepté d’être découverts**. Les numéros servis à vérifier cette relation ne sont pas affichés dans les conversations.
+
+Un parent peut retirer son autorisation de découverte à tout moment. Cette désactivation empêche les nouveaux échanges, sans supprimer l’historique déjà accessible aux participants. Le signalement d’un comportement abusif peut entraîner une limitation d’accès conformément à la loi.
+
+L’agenda permet d’enregistrer des événements et rappels familiaux. Le parent est responsable des informations qu’il y ajoute et doit éviter d’y inscrire des données inutilement sensibles.
 
 ## 5. Contenus et propriété intellectuelle
 
-Le Fournisseur ou ses concédants détiennent les droits sur l’Application, son logiciel, son design, ses marques et ses contenus pédagogiques, sous réserve des droits de tiers. Les présentes conditions vous accordent un droit personnel, limité, non exclusif, non transférable et révocable d’utiliser l’Application conformément à sa destination. Elles ne transfèrent aucun droit de propriété.
+L’Application, son logiciel, son identité visuelle, sa marque et ses contenus pédagogiques appartiennent au Propriétaire ou à ses concédants, sous réserve des droits de tiers. Aucun droit de propriété n’est transféré à l’utilisateur.
 
-Vous conservez les droits que vous détenez sur les contenus que vous soumettez. Vous autorisez le Fournisseur, pour la durée nécessaire à l’exploitation du service, à héberger, traiter, reproduire et afficher ces contenus uniquement dans la mesure nécessaire à leur transmission, au fonctionnement des fonctionnalités demandées, à la sécurité et à l’assistance. Cette autorisation prend fin lorsque les contenus sont supprimés, sauf conservation technique ou légale nécessaire.
+Vous conservez les droits que vous détenez sur les contenus que vous soumettez. Vous autorisez leur hébergement, traitement, reproduction et affichage uniquement dans la mesure nécessaire au fonctionnement, à la sécurité et à l’assistance du service. Cette autorisation prend fin lorsque les contenus sont supprimés, sauf conservation technique ou légale nécessaire.
 
-## 6. Abonnements et paiements
+## 6. Droits d’utilisation, licence et transfert
 
-Certaines fonctionnalités nécessitent des frais d’inscription ou un abonnement payant. Le prix, la durée, le contenu de l’offre, la devise et les modalités applicables sont ceux présentés dans l’Application avant la confirmation du paiement. Les tarifs peuvent être affichés en francs CFA (XOF) lorsque cette devise est proposée.
+Vous recevez un droit personnel, limité, non exclusif et révocable d’utiliser l’Application conformément à sa destination. **La mention “non transférable” signifie que vous ne pouvez pas céder votre compte, votre abonnement ou votre licence d’utilisation à une autre personne sans autorisation.** Elle ne concerne pas la propriété de l’Application elle-même.
 
-Les paiements peuvent être traités par Stripe, Wave ou Orange Money selon l’option disponible. Le prestataire de paiement peut appliquer ses propres conditions et traiter les données nécessaires à la transaction. L’Application conserve des informations de suivi telles que la formule, le montant, le statut et les références de paiement ; les données complètes de carte sont gérées par le prestataire concerné.
+**Thierno Malick Camara est l’administrateur et le propriétaire de Daddy's School, sous l’égide de Sénégal Trading Compagny.** Le rôle d’Amadou Diawara est celui de développeur associé ; il ne modifie pas cette répartition de propriété.
 
-La facturation, le renouvellement, l’échéance, l’annulation et les éventuelles conditions de remboursement dépendent de l’offre choisie, du moyen de paiement et de la loi applicable. Ces modalités vous sont présentées au moment de l’achat ou par le prestataire concerné. En cas de question sur un paiement, contactez **damadoudiawara@gmail.com** avec les informations de transaction, sans transmettre de numéro complet de carte ni de code secret.
+Le Propriétaire peut, dans le respect de la loi et des règles des plateformes concernées, transférer ou faire transférer l’Application, une activité, des droits d’exploitation ou un compte développeur à une organisation, une entreprise ou un autre titulaire éligible. Un tel transfert peut nécessiter une vérification d’identité, des documents juridiques, la validation du nouveau titulaire et l’approbation de la plateforme.
 
-## 7. Disponibilité, mises à jour et mode hors connexion
+Google Play distingue notamment le **transfert d’une application vers un autre compte développeur** et le **transfert de propriété d’un compte Play Console**. Leur possibilité et leurs conditions dépendent du type de compte, de sa monétisation, de son état de conformité et des règles en vigueur. Les utilisateurs seront informés de tout changement affectant réellement l’exploitation ou les conditions du service.
 
-Nous faisons des efforts raisonnables pour maintenir l’Application, mais ne garantissons pas un accès ininterrompu ni l’absence d’erreurs. Certaines fonctionnalités nécessitent Internet, un appareil compatible ou des services tiers. La disponibilité peut être affectée par la maintenance, le réseau ou un événement indépendant de notre volonté.
+## 7. Abonnements et paiements
 
-L’Application peut stocker temporairement certaines données sur votre appareil pour permettre l’usage hors connexion. Les modifications hors connexion peuvent nécessiter une connexion ultérieure pour être synchronisées. Des mises à jour peuvent être nécessaires au maintien du service.
+Certaines fonctionnalités nécessitent des frais d’inscription ou un abonnement payant. Le prix, la durée, le contenu de l’offre, la devise et les conditions applicables sont présentés avant la confirmation du paiement. Les tarifs peuvent être affichés en francs CFA (XOF).
 
-Les frais de connexion, de données mobiles ou d’itinérance facturés par votre opérateur restent à votre charge.
+Les paiements peuvent être traités par Stripe, Wave ou Orange Money selon l’option disponible. Le prestataire concerné applique ses propres conditions et traite les données nécessaires à la transaction. Ne transmettez jamais un numéro complet de carte ou un code secret de paiement dans une demande d’assistance.
 
-## 8. Services tiers
+La facturation, l’échéance, l’annulation et les éventuels remboursements dépendent de l’offre choisie, du moyen de paiement et de la loi applicable. Pour toute question, contactez le Propriétaire avec la référence de la transaction.
 
-L’Application s’appuie notamment sur Supabase, Firebase/Google, Google Gemini pour certaines fonctions d’IA, ainsi que sur les prestataires de paiement disponibles. L’utilisation de leurs services peut être soumise à leurs propres conditions et politiques. Le Fournisseur n’est pas responsable des services qu’il ne contrôle pas, sans limiter les droits que la loi vous accorde.
+## 8. Disponibilité, mises à jour et mode hors connexion
 
-## 9. Suspension et résiliation
+Nous faisons des efforts raisonnables pour maintenir l’Application, sans garantir un accès ininterrompu ni l’absence d’erreurs. Certaines fonctions nécessitent Internet, un appareil compatible ou des services tiers. La disponibilité peut être affectée par la maintenance, le réseau ou un événement indépendant de notre volonté.
 
-Vous pouvez cesser d’utiliser l’Application et demander la suppression de votre compte en contactant **damadoudiawara@gmail.com**. Les données peuvent être conservées lorsqu’une obligation légale ou un motif légitime le nécessite, conformément à la Politique de confidentialité.
+Certaines données sont conservées sur l’appareil pour permettre un usage hors connexion. Des mises à jour peuvent être proposées ou rendues nécessaires au maintien du service. Les frais de connexion, de données mobiles ou d’itinérance restent à votre charge.
 
-Nous pouvons restreindre ou suspendre l’accès, dans la mesure permise par la loi, si cela est nécessaire pour protéger les utilisateurs ou le service, répondre à une obligation légale, traiter un incident de sécurité ou faire cesser un manquement aux présentes conditions. Lorsque cela est raisonnablement possible, nous vous informerons du motif et des mesures à prendre. La résiliation met fin au droit d’utiliser l’Application, sans supprimer les droits impératifs dont vous bénéficiez.
+## 9. Services tiers
 
-## 10. Responsabilité
+L’Application s’appuie notamment sur Supabase, Firebase Cloud Messaging, GitHub pour la distribution des mises à jour et les prestataires de paiement disponibles. Leurs services peuvent être soumis à leurs propres conditions et politiques. Le Propriétaire n’est pas responsable des services qu’il ne contrôle pas, sans limiter les droits que la loi vous accorde.
+
+## 10. Suspension et résiliation
+
+Vous pouvez cesser d’utiliser l’Application et demander la suppression de votre compte en contactant le Propriétaire. Certaines données peuvent être conservées lorsqu’une obligation légale ou un motif légitime le nécessite, conformément à la Politique de confidentialité.
+
+Nous pouvons restreindre ou suspendre l’accès, dans la mesure permise par la loi, pour protéger les utilisateurs ou le service, répondre à une obligation légale, traiter un incident de sécurité ou faire cesser un manquement à ces Conditions. Lorsque cela est raisonnablement possible, nous vous informerons du motif et des mesures à prendre.
+
+## 11. Responsabilité
 
 L’Application et ses contenus sont fournis dans la mesure permise par la loi. Nous prenons des mesures raisonnables pour assurer le fonctionnement du service, mais ne garantissons pas que les contenus soient toujours exacts, exhaustifs ou adaptés à chaque besoin pédagogique.
 
-Dans la mesure permise par la loi, le Fournisseur n’est pas responsable des pertes indirectes ou des dommages résultant d’une mauvaise utilisation de l’Application, d’une interruption imputable à un réseau ou service tiers, ou du fait de se fier sans vérification à une réponse automatisée. Cette clause ne limite pas la responsabilité qui ne peut être exclue ou limitée par la loi, notamment en cas de faute intentionnelle, fraude ou dommage corporel lorsque la loi l’interdit.
+Dans la mesure permise par la loi, le Propriétaire n’est pas responsable des pertes indirectes résultant d’une mauvaise utilisation, d’une interruption imputable à un réseau ou à un service tiers. Cette clause ne limite pas la responsabilité qui ne peut être exclue ou limitée par la loi, notamment en cas de faute intentionnelle, fraude ou dommage corporel.
 
-## 11. Données personnelles
+## 12. Données personnelles
 
-Le traitement des données personnelles, y compris les informations concernant les enfants, est décrit dans la [Politique de confidentialité](privacy-policy.html), qui fait partie des informations relatives à l’utilisation de l’Application. Veuillez la lire avant d’utiliser le service.
+Le traitement des données personnelles, y compris celles des enfants, est décrit dans la [Politique de confidentialité](privacy-policy.html). Veuillez la lire avant d’utiliser le service. Elle précise notamment les finalités, les destinataires, la conservation et les modalités d’exercice de vos droits.
 
-## 12. Modifications des conditions
+## 13. Modifications des conditions
 
-Nous pouvons mettre à jour ces conditions pour tenir compte de changements du service ou de la loi. La version actualisée sera publiée avec sa date de mise à jour. En cas de modification importante, nous vous en informerons par un moyen approprié lorsque la loi l’exige. Si votre consentement est nécessaire, la modification ne prendra effet qu’après l’avoir obtenu.
+Nous pouvons mettre à jour ces Conditions pour tenir compte des changements du service ou de la loi. La version actualisée sera publiée avec sa date de mise à jour. En cas de modification importante, nous vous en informerons par un moyen approprié et demanderons votre consentement lorsque la loi l’exige.
 
-## 13. Droit applicable et règlement des litiges
+## 14. Droit applicable et règlement des litiges
 
-Les présentes conditions sont soumises au droit applicable dans la juridiction compétente, sous réserve des règles impératives de protection des consommateurs et des autres droits qui ne peuvent être écartés. Tout litige sera traité par les juridictions compétentes déterminées par la loi applicable.
+Ces Conditions sont soumises au droit sénégalais, sous réserve des règles impératives applicables dans votre pays de résidence. Les litiges relèvent des juridictions sénégalaises compétentes, sauf disposition impérative contraire.
 
-## 14. Contact
+## 15. Contact
 
-Pour toute question, réclamation ou demande concernant l’Application ou ces conditions, contactez **Amadou Diawara** à **damadoudiawara@gmail.com** ou au **77 334 58 58**.
+Pour toute question, réclamation ou demande concernant l’Application ou ces Conditions, contactez :
+
+- **Thierno Malick Camara — Administrateur et propriétaire**, Sénégal Trading Compagny ;
+- téléphone : [77 334 58 58](tel:+221773345858) ;
+- email : [thiernomalickcamara@gmail.com](mailto:thiernomalickcamara@gmail.com) ;
+- email professionnel : [senegaltradingcompagny@gmail.com](mailto:senegaltradingcompagny@gmail.com).
+
+**Amadou Diawara — Développeur associé.**
