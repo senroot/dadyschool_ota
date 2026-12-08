@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.1.10",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.10/Daddy_s_School-0.1.10.apk",
-  "sha256": "5336ddddb9119c715fc3fa3fe20490906a506ba11bc5126fce7d9bfcf919ffbe",
+  "versionCode": 12,
+  "versionName": "0.1.11",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.11/Daddy_s_School-0.1.11.apk",
+  "sha256": "1f58add6586d451bd09545582b272d8b8af8d7aaaf2f920585d9949442c7e58e",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Exercices primaire/collège corrigés : Directions CM2 débloqué, affichage lisible sans mots coupés, notes sur 20 cohérentes et graphiques hebdomadaires contenus dans leur cadre."
+  "body": "Corrections des exercices (phrases à trous, cartes, figures), supports visuels ajoutés, contrôle de connaissances élargi à toutes les leçons terminées avec un contrôle général, moyennes et graphiques corrigés, interface adaptée aux petits écrans."
 }
