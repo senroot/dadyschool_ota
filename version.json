@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.13",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.13/Daddy_s_School-0.1.13.apk",
-  "sha256": "25a6e7b278b984d15159082602b3cfbc716045410c821d2e54c96966ea6e97c6",
+  "versionCode": 15,
+  "versionName": "0.1.14",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.14/Daddy_s_School-0.1.14.apk",
+  "sha256": "5101e138a90713703af9f81f3a8da92c750bd0ad688032b145db4e9aa0871ac5",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Notifications de mise à jour reçues par tous les appareils, même sans compte connecté. Ajout de la gestion des agents et du montant total encaissé dans l’espace de pilotage."
+  "body": "Guide parent allégé : fond discret, zones mises en évidence sans halo, petite bulle transparente avec une croix pour fermer, saisie des formulaires libre."
 }
