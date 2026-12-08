@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.11",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.11/Daddy_s_School-0.1.11.apk",
-  "sha256": "3ff81e12ec7068796d8214b15ff2ad7c4eba7d95eca6da54e06ee95fbe3a39ee",
+  "versionCode": 13,
+  "versionName": "0.1.12",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.12/Daddy_s_School-0.1.12.apk",
+  "sha256": "51cc307c67a13dc43ed10bd1daa2362dd811474eb05de62a759e4bdc6b0ec8f4",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Corrections des exercices (phrases à trous, cartes, figures), supports visuels ajoutés, contrôle de connaissances élargi à toutes les leçons terminées avec un contrôle général, moyennes et graphiques corrigés, interface adaptée aux petits écrans."
+  "body": "Contrôle de connaissances fiabilisé : les exercices non convertibles ne bloquent plus le chargement, prise en charge des mots à trous et des vrais/faux, tests ajoutés."
 }
