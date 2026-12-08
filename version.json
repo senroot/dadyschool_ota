@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.12",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.12/Daddy_s_School-0.1.12.apk",
-  "sha256": "51cc307c67a13dc43ed10bd1daa2362dd811474eb05de62a759e4bdc6b0ec8f4",
+  "versionCode": 14,
+  "versionName": "0.1.13",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.13/Daddy_s_School-0.1.13.apk",
+  "sha256": "25a6e7b278b984d15159082602b3cfbc716045410c821d2e54c96966ea6e97c6",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Contrôle de connaissances fiabilisé : les exercices non convertibles ne bloquent plus le chargement, prise en charge des mots à trous et des vrais/faux, tests ajoutés."
+  "body": "Notifications de mise à jour reçues par tous les appareils, même sans compte connecté. Ajout de la gestion des agents et du montant total encaissé dans l’espace de pilotage."
 }
