@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "0.1.14",
-  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.14/Daddy_s_School-0.1.14.apk",
-  "sha256": "5101e138a90713703af9f81f3a8da92c750bd0ad688032b145db4e9aa0871ac5",
+  "versionCode": 16,
+  "versionName": "0.1.15",
+  "apkUrl": "https://github.com/senroot/dadyschool_ota/releases/download/v0.1.15/Daddy_s_School-0.1.15.apk",
+  "sha256": "3a4a5be462f8104bce307e1eb295df17a6702049cb5e84d52bac361b039bb53d",
   "mandatory": false,
   "title": "Nouvelle version disponible",
-  "body": "Guide parent allégé : fond discret, zones mises en évidence sans halo, petite bulle transparente avec une croix pour fermer, saisie des formulaires libre."
+  "body": "Guide parent : la bulle de l'étape 4 « Renseignez son profil » est remontée tout en haut pour laisser le formulaire visible, sans bloquer la saisie."
 }
